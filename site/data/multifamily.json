@@ -1,0 +1,26 @@
+[
+ {
+  "quarter": "2025-Q2",
+  "vacancy": 4.7,
+  "asking_rent": 2257,
+  "rent_yoy": 1.7
+ },
+ {
+  "quarter": "2025-Q4",
+  "vacancy": 5.2,
+  "asking_rent": 2226,
+  "rent_yoy": -0.7
+ },
+ {
+  "quarter": "2026-Q1",
+  "vacancy": 5.8,
+  "asking_rent": 2224,
+  "rent_yoy": -0.9
+ },
+ {
+  "quarter": "2026-Q2",
+  "vacancy": 5.8,
+  "asking_rent": 2232,
+  "rent_yoy": -1.1
+ }
+]

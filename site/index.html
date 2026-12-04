@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DC Metro Commercial Real Estate Tracker | Christian White</title>
+<meta name="description" content="Office, industrial, multifamily and data center market stats for Washington DC, Northern Virginia and Suburban Maryland, with weekly economic data and commentary by Christian White.">
+<link rel="stylesheet" href="assets/style.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
+<script src="assets/app.js" defer></script>
+</head>
+<body>
+<div class="cre">
+  <header id="top">
+    <p class="cre-eyebrow">Washington, DC · Northern Virginia · Suburban Maryland</p>
+    <h1 class="cre-title">DC Metro Commercial Real Estate Tracker</h1>
+    <p class="cre-byline">By Christian White · Finance, James Madison University</p>
+    <p class="cre-lede">Office vacancy stands at <b data-k="office_latest|market=Northern Virginia|vacancy|pct">—</b> in Northern Virginia, <b data-k="office_latest|market=Washington DC|vacancy|pct">—</b> in the District and <b data-k="office_latest|market=Suburban Maryland|vacancy|pct">—</b> in Suburban Maryland. The region has <b data-k="macro_latest||federal_jobs|k">—</b> federal jobs, a change of <b data-k="macro_latest||federal_change_since_dec24|signedk">—</b> since December 2024, and Northern Virginia data center vacancy is just <b data-k="dc_latest||vacancy|pct">—</b>.</p>
+  </header>
+
+  <section id="pulse" aria-label="Regional pulse">
+    <div class="cre-grid">
+      <div class="cre-card">
+        <div class="cre-card-h">Federal jobs, DC metro</div>
+        <div class="cre-big" data-k="macro_latest||federal_jobs|k">—</div>
+        <div class="cre-sub"><span data-k="macro_latest||federal_change_since_dec24|signedk" data-good="up">—</span> since Dec 2024 · <span data-k="macro_latest||federal_month|month">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">Total jobs, DC metro</div>
+        <div class="cre-big" data-k="macro_latest||nonfarm_jobs|k">—</div>
+        <div class="cre-sub"><span data-k="macro_latest||nonfarm_change_yoy|signedk" data-good="up">—</span> vs <span data-k="macro_latest||nonfarm_base_month|month">—</span> · <span data-k="macro_latest||nonfarm_month|month">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">Unemployment, DC metro</div>
+        <div class="cre-big" data-k="macro_latest||unemployment|pct">—</div>
+        <div class="cre-sub"><span data-k="macro_latest||unemployment_change_yoy_pts|pts" data-good="down">—</span> pts vs <span data-k="macro_latest||unemployment_base_month|month">—</span> · <span data-k="macro_latest||unemployment_month|month">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">10-year Treasury yield</div>
+        <div class="cre-big" data-k="weekly_latest|series=treasury_10y|value|pct2">—</div>
+        <div class="cre-sub"><span data-k="weekly_latest|series=treasury_10y|change_bps|bps" data-good="down">—</span> on the week · <span data-k="weekly_latest|series=treasury_10y|change_yoy_bps|bps" data-good="down">—</span> on the year</div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="cre-tabs" role="tablist" aria-label="Sections">
+    <button class="cre-tab" role="tab" data-tab="weekly" aria-selected="true">This week</button>
+    <button class="cre-tab" role="tab" data-tab="office" aria-selected="false">Office</button>
+    <button class="cre-tab" role="tab" data-tab="industrial" aria-selected="false">Industrial</button>
+    <button class="cre-tab" role="tab" data-tab="multifamily" aria-selected="false">Multifamily</button>
+    <button class="cre-tab" role="tab" data-tab="datacenters" aria-selected="false">Data centers</button>
+    <button class="cre-tab" role="tab" data-tab="economy" aria-selected="false">Economy</button>
+  </nav>
+
+  <!-- THIS WEEK -->
+  <section class="cre-panel" id="weekly" role="tabpanel">
+    <h2 class="cre-h2 first">My weekly take</h2>
+    <p class="cre-note">Each week I write up what moved in the DC market and what I think it means. These are my own views, not investment advice.</p>
+    <div class="cre-card" id="take-latest"><p class="cre-empty">Loading…</p></div>
+    <h3 class="cre-h3 spaced">Past takes</h3>
+    <div class="cre-archive" id="take-archive"></div>
+
+    <h2 class="cre-h2">This week’s numbers</h2>
+    <div class="cre-grid">
+      <div class="cre-card">
+        <div class="cre-card-h">10-year Treasury yield</div>
+        <div class="cre-big" data-k="weekly_latest|series=treasury_10y|value|pct2">—</div>
+        <div class="cre-sub"><span data-k="weekly_latest|series=treasury_10y|change_bps|bps" data-good="down">—</span> on the week · <span data-k="weekly_latest|series=treasury_10y|change_yoy_bps|bps" data-good="down">—</span> on the year</div>
+        <div class="cre-sub">Week ending <span data-k="weekly_latest|series=treasury_10y|date|date">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">30-year mortgage rate</div>
+        <div class="cre-big" data-k="weekly_latest|series=mortgage_30y|value|pct2">—</div>
+        <div class="cre-sub"><span data-k="weekly_latest|series=mortgage_30y|change_bps|bps" data-good="down">—</span> on the week · <span data-k="weekly_latest|series=mortgage_30y|change_yoy_bps|bps" data-good="down">—</span> on the year</div>
+        <div class="cre-sub">Survey of <span data-k="weekly_latest|series=mortgage_30y|date|date">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">Jobless claims, DC + VA + MD</div>
+        <div class="cre-big" data-k="weekly_latest|series=claims_region|value|int">—</div>
+        <div class="cre-sub">4-week avg <span data-k="weekly_latest|series=claims_region|avg_4wk|int">—</span> · <span data-k="weekly_latest|series=claims_region|change_yoy_pct|spct" data-good="down">—</span> vs a year ago</div>
+        <div class="cre-sub">Week ending <span data-k="weekly_latest|series=claims_region|date|date">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">Jobless claims, U.S.</div>
+        <div class="cre-big" data-k="weekly_latest|series=claims_us|value|int">—</div>
+        <div class="cre-sub">4-week avg <span data-k="weekly_latest|series=claims_us|avg_4wk|int">—</span> · <span data-k="weekly_latest|series=claims_us|change_yoy_pct|spct" data-good="down">—</span> vs a year ago</div>
+        <div class="cre-sub">Week ending <span data-k="weekly_latest|series=claims_us|date|date">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">CRE loans held by U.S. banks</div>
+        <div class="cre-big">$<span data-k="weekly_latest|series=bank_cre_loans_bn|value|dec1">—</span><span class="cre-sub"> billion</span></div>
+        <div class="cre-sub"><span data-k="weekly_latest|series=bank_cre_loans_bn|change_yoy_pct|spct">—</span> vs a year ago</div>
+        <div class="cre-sub">Week of <span data-k="weekly_latest|series=bank_cre_loans_bn|date|date">—</span></div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">CRE loan delinquency, U.S. banks</div>
+        <div class="cre-big" data-k="delinq_latest||delinquency|pct2">—</div>
+        <div class="cre-sub"><span data-k="delinq_latest||change_yoy_bps|bps" data-good="down">—</span> vs a year ago</div>
+        <div class="cre-sub">Quarterly · <span data-k="delinq_latest||quarter|q">—</span></div>
+      </div>
+    </div>
+    <div class="cre-grid2 gap-top">
+      <div class="cre-card">
+        <h3 class="cre-h3">Rates, weekly</h3>
+        <div class="cre-legend"><span><i class="cre-sw c0"></i>10-yr Treasury</span><span><i class="cre-sw c3"></i>30-yr mortgage</span></div>
+        <div class="cre-chart" data-chart="wk-rates"></div>
+        <p class="cre-note">The 10-year yield is the base most CRE loans and cap rates are priced off. When it rises, property values come under pressure.</p>
+      </div>
+      <div class="cre-card">
+        <h3 class="cre-h3">New jobless claims, weekly</h3>
+        <div class="cre-legend"><span><i class="cre-sw c0"></i>DC</span><span><i class="cre-sw c1"></i>Virginia</span><span><i class="cre-sw c2"></i>Maryland</span></div>
+        <div class="cre-chart" data-chart="wk-claims"></div>
+        <p class="cre-note">The fastest read on layoffs in the region, including federal contractors. Not seasonally adjusted, so holiday weeks spike.</p>
+      </div>
+    </div>
+    <div class="cre-card gap-top">
+      <h3 class="cre-h3">Commercial real estate loans on U.S. bank balance sheets</h3>
+      <div class="cre-chart" data-chart="wk-loans"></div>
+      <p class="cre-note">A rough gauge of whether banks are lending into CRE or pulling back. Federal Reserve H.8 release, all commercial banks, seasonally adjusted.</p>
+    </div>
+    <p class="cre-note">Sources: FRED (Federal Reserve Bank of St. Louis), drawing on the U.S. Treasury, Freddie Mac’s Primary Mortgage Market Survey, the U.S. Department of Labor and the Federal Reserve Board. Updated every Monday.</p>
+  </section>
+
+  <!-- OFFICE -->
+  <section class="cre-panel" id="office" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Vacancy is edging down across the region as private-sector tenants lease up the best buildings and older ones are taken off the market for conversion, which offsets federal downsizing. Northern Virginia is recovering fastest, helped by defense and AI-related demand. In the District, trophy space is tight while Class B buildings hold most of the empty space.</p>
+    </div>
+    <div class="cre-grid" data-market-cards="office_latest" data-rent-label="Asking rent (FS)">
+      <div class="cre-card" data-market="Washington DC"><div class="cre-card-h">Washington, DC</div></div>
+      <div class="cre-card" data-market="Northern Virginia"><div class="cre-card-h">Northern Virginia</div></div>
+      <div class="cre-card" data-market="Suburban Maryland"><div class="cre-card-h">Suburban Maryland</div></div>
+    </div>
+    <h2 class="cre-h2">Office vacancy by market</h2>
+    <div class="cre-card">
+      <div class="cre-legend"><span><i class="cre-sw c0"></i>Washington, DC</span><span><i class="cre-sw c1"></i>Northern Virginia</span><span><i class="cre-sw c2"></i>Suburban Maryland</span></div>
+      <div class="cre-chart" data-chart="office"></div>
+      <p class="cre-note">Total vacancy (direct + sublease), all classes, as published by CBRE each quarter. Points marked “derived” in the table below are worked out from a change CBRE reported.</p>
+    </div>
+    <h2 class="cre-h2">Every quarter on file</h2>
+    <div class="cre-tblwrap"><table class="cre-tbl" data-table="office"></table></div>
+  </section>
+
+  <!-- INDUSTRIAL -->
+  <section class="cre-panel" id="industrial" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Northern Virginia is one of the tightest industrial markets in the country. Rents keep climbing because data center projects are eating land that would otherwise hold warehouses. Suburban Maryland has more space available and lower rents, so large users needing room are increasingly looking east of the Potomac.</p>
+    </div>
+    <div class="cre-grid2" data-market-cards="industrial_latest" data-rent-label="Asking rent (NNN)">
+      <div class="cre-card" data-market="Northern Virginia"><div class="cre-card-h">Northern Virginia</div></div>
+      <div class="cre-card" data-market="Suburban Maryland"><div class="cre-card-h">Suburban Maryland</div></div>
+    </div>
+    <div class="cre-grid2 gap-top">
+      <div class="cre-card">
+        <h3 class="cre-h3">Industrial vacancy</h3>
+        <div class="cre-legend"><span><i class="cre-sw c1"></i>Northern Virginia</span><span><i class="cre-sw c2"></i>Suburban Maryland</span></div>
+        <div class="cre-chart" data-chart="ind-vac"></div>
+      </div>
+      <div class="cre-card">
+        <h3 class="cre-h3">Average asking rent, $/SF NNN</h3>
+        <div class="cre-legend"><span><i class="cre-sw c1"></i>Northern Virginia</span><span><i class="cre-sw c2"></i>Suburban Maryland</span></div>
+        <div class="cre-chart" data-chart="ind-rent"></div>
+      </div>
+    </div>
+    <p class="cre-note">CBRE figures. The District itself has very little industrial space, so it isn't tracked separately.</p>
+    <h2 class="cre-h2">Every quarter on file</h2>
+    <div class="cre-tblwrap"><table class="cre-tbl" data-table="industrial"></table></div>
+  </section>
+
+  <!-- MULTIFAMILY -->
+  <section class="cre-panel" id="multifamily" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Two heavy years of new apartment deliveries met a region that was losing jobs, so vacancy rose and rents slipped. New construction is now slowing sharply, which is why most forecasters expect the market to stabilize through 2027. Investors are already buying again, mostly older, lower-cost properties.</p>
+    </div>
+    <div class="cre-grid">
+      <div class="cre-card">
+        <div class="cre-card-h">Metro vacancy</div>
+        <div class="cre-big" data-k="mf_latest||vacancy|pct">—</div>
+        <div class="cre-sub"><span data-k="mf_latest||quarter|q">—</span> · <span data-k="mf_latest||vacancy_change_bps|bps" data-good="down">—</span> vs prior report</div>
+      </div>
+      <div class="cre-card">
+        <div class="cre-card-h">Average asking rent</div>
+        <div class="cre-big"><span data-k="mf_latest||asking_rent|usd0">—</span><span class="cre-sub"> /mo</span></div>
+        <div class="cre-sub"><span data-k="mf_latest||rent_yoy|spct" data-good="up">—</span> year over year</div>
+      </div>
+    </div>
+    <div class="cre-grid2 gap-top">
+      <div class="cre-card"><h3 class="cre-h3">Apartment vacancy, DC metro</h3><div class="cre-chart" data-chart="mf-vac"></div></div>
+      <div class="cre-card"><h3 class="cre-h3">Asking rent growth, year over year</h3><div class="cre-chart" data-chart="mf-rent"></div></div>
+    </div>
+    <p class="cre-note">Northmarq quarterly reports (built on Yardi and CoStar data), covering the whole metro. Other firms measure apartment vacancy differently, so the series is kept to one source.</p>
+  </section>
+
+  <!-- DATA CENTERS -->
+  <section class="cre-panel" id="datacenters" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Northern Virginia, centered on Loudoun County (“Data Center Alley”), is the largest data center market in North America. Practically nothing is vacant, and most capacity is leased before it's built. The constraint is no longer demand but power: how fast Dominion Energy can deliver electricity, plus land and local permitting. In H1 2026 Atlanta passed Northern Virginia in capacity under construction, though Northern Virginia remains far larger overall.</p>
+    </div>
+    <div class="cre-grid">
+      <div class="cre-card"><div class="cre-card-h">Operating capacity</div><div class="cre-big" data-k="dc_latest||inventory_mw|mw">—</div><div class="cre-sub" data-k="dc_latest||period|h">—</div></div>
+      <div class="cre-card"><div class="cre-card-h">Vacancy</div><div class="cre-big" data-k="dc_latest||vacancy|pct">—</div><div class="cre-sub"><span data-k="dc_latest||vacancy_change_yoy_bps|bps" data-good="down">—</span> year over year</div></div>
+      <div class="cre-card"><div class="cre-card-h">Under construction</div><div class="cre-big" data-k="dc_latest||under_construction_mw|mw">—</div><div class="cre-sub">Mostly preleased</div></div>
+      <div class="cre-card"><div class="cre-card-h">Net absorption, half-year</div><div class="cre-big" data-k="dc_latest||net_absorption_mw|mw">—</div><div class="cre-sub">Most of any North American market</div></div>
+    </div>
+    <div class="cre-card gap-top">
+      <h3 class="cre-h3">Data center vacancy, Northern Virginia</h3>
+      <div class="cre-chart" data-chart="dc"></div>
+      <p class="cre-note">CBRE North America Data Center Trends, published twice a year. Capacity is measured in megawatts (MW) of power, not square feet.</p>
+    </div>
+  </section>
+
+  <!-- ECONOMY -->
+  <section class="cre-panel" id="economy" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Federal employment drives demand for DC office space, and it fell sharply after 2025's workforce cuts. Higher long-term interest rates raise borrowing costs and push cap rates up, which makes sales and new construction harder to finance.</p>
+    </div>
+    <div class="cre-card">
+      <h3 class="cre-h3">Federal government jobs, DC metro (thousands)</h3>
+      <div class="cre-chart" data-chart="fed"></div>
+    </div>
+    <div class="cre-grid2 gap-top">
+      <div class="cre-card"><h3 class="cre-h3">10-year Treasury yield, monthly average</h3><div class="cre-chart" data-chart="10y"></div></div>
+      <div class="cre-card"><h3 class="cre-h3">Unemployment rate, DC metro</h3><div class="cre-chart" data-chart="unemp"></div></div>
+    </div>
+    <p class="cre-note">FRED, from BLS data for the Washington-Arlington-Alexandria metro area. Federal jobs are seasonally adjusted, unemployment is not, and the BLS skipped October 2025 during the government shutdown.</p>
+
+    <h2 class="cre-h2">The national picture</h2>
+    <div class="cre-take">
+      <p>National forces set the price of money for every DC deal. The Fed controls short-term rates, but CRE loans are priced off longer-term rates like the 10-year Treasury, which also reflects inflation expectations. Inflation that stays high keeps long rates up, and that is why cutting the fed funds rate hasn’t made borrowing for property much cheaper.</p>
+    </div>
+    <div class="cre-grid">
+      <div class="cre-card"><div class="cre-card-h">Fed funds rate</div><div class="cre-big" data-k="national_latest||fed_funds|pct2">—</div><div class="cre-sub"><span data-k="national_latest||fed_funds_change_yoy_bps|bps">—</span> over 12 months · <span data-k="national_latest||fed_funds_month|month">—</span></div></div>
+      <div class="cre-card"><div class="cre-card-h">Inflation (CPI, year over year)</div><div class="cre-big" data-k="national_latest||cpi_yoy|pct">—</div><div class="cre-sub" data-k="national_latest||cpi_month|month">—</div></div>
+      <div class="cre-card"><div class="cre-card-h">U.S. payroll jobs</div><div class="cre-big" data-k="national_latest||payrolls_change_12m|signedk" data-good="up">—</div><div class="cre-sub">Change since <span data-k="national_latest||payrolls_base_month|month">—</span> · <span data-k="national_latest||payrolls_month|month">—</span></div></div>
+      <div class="cre-card"><div class="cre-card-h">U.S. unemployment</div><div class="cre-big" data-k="national_latest||us_unemployment|pct">—</div><div class="cre-sub"><span data-k="national_latest||us_unemployment_change_yoy_pts|pts" data-good="down">—</span> pts over 12 months · <span data-k="national_latest||us_unemployment_month|month">—</span></div></div>
+    </div>
+    <div class="cre-grid2 gap-top">
+      <div class="cre-card"><h3 class="cre-h3">Short vs long rates</h3><div class="cre-legend"><span><i class="cre-sw c0"></i>Fed funds</span><span><i class="cre-sw c1"></i>10-yr Treasury</span></div><div class="cre-chart" data-chart="nat-rates"></div></div>
+      <div class="cre-card"><h3 class="cre-h3">Inflation, year over year</h3><div class="cre-chart" data-chart="cpi"></div></div>
+    </div>
+    <div class="cre-card gap-top">
+      <h3 class="cre-h3">Share of bank CRE loans that are delinquent</h3>
+      <div class="cre-chart" data-chart="delinq"></div>
+      <p class="cre-note">Loans 30+ days past due or no longer accruing interest, all U.S. commercial banks (Federal Reserve).</p>
+    </div>
+  </section>
+
+  <details class="cre-method">
+    <summary>Methodology, definitions and sources</summary>
+    <ul>
+      <li><b>Vacancy</b>: share of space that is empty, including sublease space. <b>Net absorption</b>: space newly occupied minus space vacated during the quarter; positive means demand is growing. <b>Asking rent</b>: what landlords advertise per square foot per year (FS = full service, the tenant's rent includes operating costs; NNN = triple net, the tenant pays taxes, insurance and upkeep on top).</li>
+      <li><b>One source per sector</b>: office and industrial use CBRE, multifamily uses Northmarq, data centers use CBRE, and the economy uses FRED. Brokers define markets and vacancy differently, so figures from different firms aren't comparable.</li>
+      <li><b>Derived points</b>: where a report gives only a change (for example “down 40 bps”), the level is worked out from the prior published figure and labeled “derived”. CBRE sometimes restates earlier quarters, so its newest report wins.</li>
+      <li><b>Updates</b>: economic data refreshes automatically every Monday from FRED. Broker figures are added within a few weeks of each quarter's reports.</li>
+      <li><b>Weekly takes</b>: personal opinions for learning and discussion, not investment advice.</li>
+      <li>Sources: CBRE Research (Washington DC, Northern Virginia and Suburban Maryland Office and Industrial Figures; North America Data Center Trends), Northmarq Washington, D.C. Multifamily Market Insights, and FRED (Federal Reserve Bank of St. Louis) series GS10, WGS10YR, MORTGAGE30US (Freddie Mac), ICSA, DCICLAIMS, VAICLAIMS, MDICLAIMS, CREACBW027SBOG, DRCRELEXFACBS, FEDFUNDS, CPIAUCSL, PAYEMS, UNRATE, WASH911URN, WASH911NA and SMU11479009091000001SA.</li>
+    </ul>
+  </details>
+  <footer class="cre-foot">
+    <p>Built by Christian White. Data last refreshed <span id="refreshed">—</span>. <a href="https://www.linkedin.com/" id="linkedin">LinkedIn</a></p>
+  </footer>
+</div>
+</body>
+</html>

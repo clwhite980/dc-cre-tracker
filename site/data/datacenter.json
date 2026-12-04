@@ -1,0 +1,26 @@
+[
+ {
+  "period": "2025-H1",
+  "vacancy": 0.7,
+  "inventory_mw": null,
+  "under_construction_mw": null,
+  "net_absorption_mw": null,
+  "note": "CBRE H1 2026 press release: 0.7% a year earlier"
+ },
+ {
+  "period": "2025-H2",
+  "vacancy": 0.5,
+  "inventory_mw": null,
+  "under_construction_mw": null,
+  "net_absorption_mw": null,
+  "note": "CBRE H2 2025 release (Mar 2026)"
+ },
+ {
+  "period": "2026-H1",
+  "vacancy": 0.2,
+  "inventory_mw": 4496.5,
+  "under_construction_mw": 2420.2,
+  "net_absorption_mw": 467.6,
+  "note": "CBRE North America Data Center Trends H1 2026"
+ }
+]

@@ -1,0 +1,128 @@
+[
+ {
+  "market": "Washington DC",
+  "quarter": "2025-Q3",
+  "vacancy": 22.4,
+  "net_absorption": null,
+  "asking_rent": null,
+  "under_construction": null,
+  "note": "Derived: Q4 2025 report says vacancy rose 10 bps to 22.5%"
+ },
+ {
+  "market": "Washington DC",
+  "quarter": "2025-Q4",
+  "vacancy": 22.5,
+  "net_absorption": -404164,
+  "asking_rent": 58.78,
+  "under_construction": 0,
+  "note": "CBRE Q4 2025"
+ },
+ {
+  "market": "Washington DC",
+  "quarter": "2026-Q1",
+  "vacancy": 22.6,
+  "net_absorption": -99600,
+  "asking_rent": 59.3,
+  "under_construction": 0,
+  "note": "CBRE Q1 2026"
+ },
+ {
+  "market": "Washington DC",
+  "quarter": "2026-Q2",
+  "vacancy": 22.2,
+  "net_absorption": 65101,
+  "asking_rent": 59.58,
+  "under_construction": 320000,
+  "note": "CBRE Q2 2026"
+ },
+ {
+  "market": "Washington DC",
+  "quarter": "2026-Q3",
+  "vacancy": 21.8,
+  "net_absorption": 360154,
+  "asking_rent": null,
+  "under_construction": null,
+  "note": "Derived: CBRE Q3 2026 reports a 40 bps decline from 22.2%"
+ },
+ {
+  "market": "Northern Virginia",
+  "quarter": "2025-Q3",
+  "vacancy": 22.7,
+  "net_absorption": null,
+  "asking_rent": null,
+  "under_construction": null,
+  "note": "Derived: CBRE Q3 2026 reports vacancy down 180 bps YoY to 20.9%"
+ },
+ {
+  "market": "Northern Virginia",
+  "quarter": "2025-Q4",
+  "vacancy": 22.4,
+  "net_absorption": 394948,
+  "asking_rent": null,
+  "under_construction": null,
+  "note": "CBRE Q4 2025 (later restated; Q1 2026 report implies 22.1%)"
+ },
+ {
+  "market": "Northern Virginia",
+  "quarter": "2026-Q1",
+  "vacancy": 21.8,
+  "net_absorption": null,
+  "asking_rent": 37.49,
+  "under_construction": null,
+  "note": "CBRE Q1 2026"
+ },
+ {
+  "market": "Northern Virginia",
+  "quarter": "2026-Q2",
+  "vacancy": 21.3,
+  "net_absorption": 380000,
+  "asking_rent": 37.75,
+  "under_construction": null,
+  "note": "CBRE Q2 2026"
+ },
+ {
+  "market": "Northern Virginia",
+  "quarter": "2026-Q3",
+  "vacancy": 20.9,
+  "net_absorption": 355000,
+  "asking_rent": 37.8,
+  "under_construction": 34000,
+  "note": "CBRE Q3 2026"
+ },
+ {
+  "market": "Suburban Maryland",
+  "quarter": "2025-Q4",
+  "vacancy": 21.8,
+  "net_absorption": null,
+  "asking_rent": null,
+  "under_construction": 0,
+  "note": "CBRE Q4 2025"
+ },
+ {
+  "market": "Suburban Maryland",
+  "quarter": "2026-Q1",
+  "vacancy": 21.5,
+  "net_absorption": 72163,
+  "asking_rent": 30.4,
+  "under_construction": 0,
+  "note": "CBRE Q1 2026"
+ },
+ {
+  "market": "Suburban Maryland",
+  "quarter": "2026-Q2",
+  "vacancy": 21.6,
+  "net_absorption": -84127,
+  "asking_rent": 30.42,
+  "under_construction": 0,
+  "note": "CBRE Q2 2026"
+ },
+ {
+  "market": "Suburban Maryland",
+  "quarter": "2026-Q3",
+  "vacancy": 21.4,
+  "net_absorption": null,
+  "asking_rent": null,
+  "under_construction": null,
+  "note": "CBRE Q3 2026; YTD absorption just under 96,000 SF"
+ }
+]

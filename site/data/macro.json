@@ -1,0 +1,240 @@
+[
+ {
+  "month": "2024-01",
+  "treasury_10y": 4.06,
+  "dc_unemployment": 2.9,
+  "dc_nonfarm_k": 3375.3,
+  "dc_federal_k": 374.5
+ },
+ {
+  "month": "2024-02",
+  "treasury_10y": 4.21,
+  "dc_unemployment": 3.0,
+  "dc_nonfarm_k": 3373.5,
+  "dc_federal_k": 374.7
+ },
+ {
+  "month": "2024-03",
+  "treasury_10y": 4.21,
+  "dc_unemployment": 2.9,
+  "dc_nonfarm_k": 3382.4,
+  "dc_federal_k": 375.0
+ },
+ {
+  "month": "2024-04",
+  "treasury_10y": 4.54,
+  "dc_unemployment": 2.6,
+  "dc_nonfarm_k": 3378.2,
+  "dc_federal_k": 375.3
+ },
+ {
+  "month": "2024-05",
+  "treasury_10y": 4.48,
+  "dc_unemployment": 2.8,
+  "dc_nonfarm_k": 3382.4,
+  "dc_federal_k": 376.0
+ },
+ {
+  "month": "2024-06",
+  "treasury_10y": 4.31,
+  "dc_unemployment": 3.3,
+  "dc_nonfarm_k": 3384.2,
+  "dc_federal_k": 377.0
+ },
+ {
+  "month": "2024-07",
+  "treasury_10y": 4.25,
+  "dc_unemployment": 3.4,
+  "dc_nonfarm_k": 3393.1,
+  "dc_federal_k": 378.6
+ },
+ {
+  "month": "2024-08",
+  "treasury_10y": 3.87,
+  "dc_unemployment": 3.5,
+  "dc_nonfarm_k": 3392.3,
+  "dc_federal_k": 377.3
+ },
+ {
+  "month": "2024-09",
+  "treasury_10y": 3.72,
+  "dc_unemployment": 3.1,
+  "dc_nonfarm_k": 3401.6,
+  "dc_federal_k": 376.9
+ },
+ {
+  "month": "2024-10",
+  "treasury_10y": 4.1,
+  "dc_unemployment": 3.2,
+  "dc_nonfarm_k": 3403.5,
+  "dc_federal_k": 377.0
+ },
+ {
+  "month": "2024-11",
+  "treasury_10y": 4.36,
+  "dc_unemployment": 3.2,
+  "dc_nonfarm_k": 3408.2,
+  "dc_federal_k": 377.0
+ },
+ {
+  "month": "2024-12",
+  "treasury_10y": 4.39,
+  "dc_unemployment": 2.9,
+  "dc_nonfarm_k": 3411.5,
+  "dc_federal_k": 377.5
+ },
+ {
+  "month": "2025-01",
+  "treasury_10y": 4.63,
+  "dc_unemployment": 3.4,
+  "dc_nonfarm_k": 3405.6,
+  "dc_federal_k": 375.5
+ },
+ {
+  "month": "2025-02",
+  "treasury_10y": 4.45,
+  "dc_unemployment": 3.6,
+  "dc_nonfarm_k": 3404.7,
+  "dc_federal_k": 374.6
+ },
+ {
+  "month": "2025-03",
+  "treasury_10y": 4.28,
+  "dc_unemployment": 3.6,
+  "dc_nonfarm_k": 3402.7,
+  "dc_federal_k": 372.7
+ },
+ {
+  "month": "2025-04",
+  "treasury_10y": 4.28,
+  "dc_unemployment": 3.3,
+  "dc_nonfarm_k": 3396.9,
+  "dc_federal_k": 370.3
+ },
+ {
+  "month": "2025-05",
+  "treasury_10y": 4.42,
+  "dc_unemployment": 3.6,
+  "dc_nonfarm_k": 3396.4,
+  "dc_federal_k": 367.9
+ },
+ {
+  "month": "2025-06",
+  "treasury_10y": 4.38,
+  "dc_unemployment": 3.9,
+  "dc_nonfarm_k": 3384.6,
+  "dc_federal_k": 365.4
+ },
+ {
+  "month": "2025-07",
+  "treasury_10y": 4.39,
+  "dc_unemployment": 4.1,
+  "dc_nonfarm_k": 3376.7,
+  "dc_federal_k": 363.7
+ },
+ {
+  "month": "2025-08",
+  "treasury_10y": 4.26,
+  "dc_unemployment": 4.2,
+  "dc_nonfarm_k": 3367.2,
+  "dc_federal_k": 355.2
+ },
+ {
+  "month": "2025-09",
+  "treasury_10y": 4.12,
+  "dc_unemployment": 4.1,
+  "dc_nonfarm_k": 3359.9,
+  "dc_federal_k": 354.1
+ },
+ {
+  "month": "2025-10",
+  "treasury_10y": 4.06,
+  "dc_unemployment": null,
+  "dc_nonfarm_k": 3311.5,
+  "dc_federal_k": 326.3
+ },
+ {
+  "month": "2025-11",
+  "treasury_10y": 4.09,
+  "dc_unemployment": 4.3,
+  "dc_nonfarm_k": 3311.7,
+  "dc_federal_k": 325.7
+ },
+ {
+  "month": "2025-12",
+  "treasury_10y": 4.14,
+  "dc_unemployment": 3.8,
+  "dc_nonfarm_k": 3312.4,
+  "dc_federal_k": 325.2
+ },
+ {
+  "month": "2026-01",
+  "treasury_10y": 4.21,
+  "dc_unemployment": 4.3,
+  "dc_nonfarm_k": 3303.2,
+  "dc_federal_k": 313.8
+ },
+ {
+  "month": "2026-02",
+  "treasury_10y": 4.13,
+  "dc_unemployment": 4.5,
+  "dc_nonfarm_k": 3293.0,
+  "dc_federal_k": 313.3
+ },
+ {
+  "month": "2026-03",
+  "treasury_10y": 4.25,
+  "dc_unemployment": 4.1,
+  "dc_nonfarm_k": 3299.3,
+  "dc_federal_k": 313.5
+ },
+ {
+  "month": "2026-04",
+  "treasury_10y": 4.32,
+  "dc_unemployment": 3.9,
+  "dc_nonfarm_k": 3302.9,
+  "dc_federal_k": 313.9
+ },
+ {
+  "month": "2026-05",
+  "treasury_10y": 4.48,
+  "dc_unemployment": 3.9,
+  "dc_nonfarm_k": 3302.9,
+  "dc_federal_k": 313.6
+ },
+ {
+  "month": "2026-06",
+  "treasury_10y": 4.47,
+  "dc_unemployment": 4.1,
+  "dc_nonfarm_k": 3311.0,
+  "dc_federal_k": 313.6
+ },
+ {
+  "month": "2026-07",
+  "treasury_10y": 4.6,
+  "dc_unemployment": 4.0,
+  "dc_nonfarm_k": 3316.5,
+  "dc_federal_k": 313.7
+ },
+ {
+  "month": "2026-08",
+  "treasury_10y": 4.68,
+  "dc_unemployment": 3.8,
+  "dc_nonfarm_k": 3301.3,
+  "dc_federal_k": 313.7
+ },
+ {
+  "month": "2026-09",
+  "treasury_10y": 4.99,
+  "dc_unemployment": 3.7,
+  "dc_nonfarm_k": 3294.7,
+  "dc_federal_k": null
+ },
+ {
+  "month": "2026-10",
+  "treasury_10y": 5.13,
+  "dc_unemployment": 3.7,
+  "dc_nonfarm_k": 3291.6,
+  "dc_federal_k": null
+ }
+]
