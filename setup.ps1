@@ -73,8 +73,9 @@ try {
     Write-Host "A browser window will open for you to sign in to Azure."
     az login | Out-Null; Check 'Azure sign-in'
   }
-  $subs = az account list --query "length(@)" -o tsv
-  if (-not $subs -or [int]$subs -eq 0) {
+  # (no parentheses in az arguments: az.cmd passes them through cmd.exe, which breaks)
+  $subIds = @(az account list --query "[].id" -o tsv | Where-Object { $_ -and $_.Trim() })
+  if ($subIds.Count -eq 0) {
     throw "Your Azure account has no subscription yet. Sign up for one (Azure for Students, if your JMU email qualifies, or the free account), then run this script again."
   }
   az provider register --namespace Microsoft.Web --wait | Out-Null
