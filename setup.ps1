@@ -49,6 +49,11 @@ try {
   Say "Step 3 of 5: preparing the repository"
   if (-not (git config --global user.name))  { git config --global user.name  "$GhName" }
   if (-not (git config --global user.email)) { git config --global user.email "$GhId+$GhUser@users.noreply.github.com" }
+  if (Test-Path deploy-workflow.yml) {
+    New-Item -ItemType Directory -Force -Path .github\workflows | Out-Null
+    Move-Item deploy-workflow.yml .github\workflows\deploy.yml -Force
+  }
+  if (-not (Test-Path .github\workflows\deploy.yml)) { throw "The publishing workflow file (.github\workflows\deploy.yml) is missing." }
   if (-not (Test-Path .git)) { git init -b main | Out-Null; Check 'git init' }
   git add -A; Check 'git add'
   git diff --cached --quiet
