@@ -83,8 +83,14 @@ try {
   az group create --name $Group --location $Region -o none; Check 'Creating the resource group'
   az staticwebapp show --name $AppName --resource-group $Group -o none 2>$null
   if ($LASTEXITCODE -ne 0) {
-    az staticwebapp create --name $AppName --resource-group $Group --location $Region --sku Free -o none
-    Check 'Creating the Static Web App'
+    # Student subscriptions only allow some regions, so try each region that offers Static Web Apps.
+    $created = $false
+    foreach ($loc in @('centralus','eastus2','westus2','westeurope','eastasia')) {
+      Write-Host "Trying region $loc ..."
+      az staticwebapp create --name $AppName --resource-group $Group --location $loc --sku Free -o none
+      if ($LASTEXITCODE -eq 0) { $created = $true; Write-Host "Created in $loc."; break }
+    }
+    if (-not $created) { throw "Azure didn't allow a Static Web App in any region on this subscription." }
   }
   $token = az staticwebapp secrets list --name $AppName --resource-group $Group --query "properties.apiKey" -o tsv
   Check 'Reading the deployment key'
