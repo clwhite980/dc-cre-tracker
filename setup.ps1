@@ -76,6 +76,7 @@ try {
   # (no parentheses in az arguments: az.cmd passes them through cmd.exe, which breaks)
   $subIds = @(az account list --query "[].id" -o tsv | Where-Object { $_ -and $_.Trim() })
   if ($subIds.Count -eq 0) {
+    az logout 2>$null | Out-Null   # so the next run asks which Microsoft account to use
     throw "Your Azure account has no subscription yet. Sign up for one (Azure for Students, if your JMU email qualifies, or the free account), then run this script again."
   }
   az provider register --namespace Microsoft.Web --wait | Out-Null
