@@ -12,22 +12,23 @@
   const hi = (p) => +p.slice(0, 4) * 2 + +p.slice(-1) - 1;             // "2026-H1"
   const di = (s) => Math.round(Date.parse(s + 'T00:00:00Z') / 864e5);  // "2026-11-20"
   const r1 = (x) => Math.round(x * 10) / 10;
-  const sign = (v, s) => (v > 0 ? '+' : '') + s;
+  // '+' for gains, a true minus sign for losses; s is the formatted absolute value
+  const sign = (v, s) => (v > 0 ? '+' : v < 0 ? '\u2212' : '') + s;
   const dayDate = (i) => new Date(i * 864e5);
 
   const fmt = {
     pct: (v) => d3.format('.1f')(v) + '%',
     pct2: (v) => d3.format('.2f')(v) + '%',
-    spct: (v) => sign(v, d3.format('.1f')(v)) + '%',
-    bps: (v) => sign(v, String(v)) + ' bps',
-    pts: (v) => sign(v, d3.format('.1f')(v)),
-    sf: (v) => sign(v, d3.format(',')(v)) + ' SF',
+    spct: (v) => sign(v, d3.format('.1f')(Math.abs(v))) + '%',
+    bps: (v) => sign(v, String(Math.abs(v))) + ' bps',
+    pts: (v) => sign(v, d3.format('.1f')(Math.abs(v))),
+    sf: (v) => sign(v, d3.format(',')(Math.abs(v))) + ' SF',
     sf0: (v) => d3.format(',')(v) + ' SF',
     usd2: (v) => '$' + d3.format(',.2f')(v),
     usd0: (v) => '$' + d3.format(',')(v),
     mw: (v) => d3.format(',.1f')(v) + ' MW',
-    k: (v) => d3.format(',.1f')(v / 1000) + 'K',
-    signedk: (v) => sign(v, d3.format(',.1f')(v / 1000)) + 'K',
+    k: (v) => (Math.abs(v) >= 1e6 ? d3.format(',.2f')(v / 1e6) + 'M' : d3.format(',.1f')(v / 1000) + 'K'),
+    signedk: (v) => sign(v, d3.format(',.1f')(Math.abs(v) / 1000)) + 'K',
     int: (v) => d3.format(',')(v),
     dec1: (v) => d3.format(',.1f')(v),
     q: (q) => (q ? `Q${q.slice(-1)} ${q.slice(0, 4)}` : ''),
@@ -314,7 +315,7 @@
     'ind-rent': (D) => ({ kind: 'q', label: 'Industrial asking rent by quarter', yFmt: (v) => '$' + d3.format('.2f')(v), height: 210,
       series: ['Northern Virginia', 'Suburban Maryland'].map((mk, i) => ({ name: mk, color: COLORS[i + 1], rows: D.industrial.filter((r) => r.market === mk), x: 'quarter', y: 'asking_rent' })) }),
     'mf-vac': (D) => ({ kind: 'q', label: 'Apartment vacancy', yFmt: pctAx, height: 210, series: [{ name: 'Vacancy', color: COLORS[0], rows: D.multifamily, x: 'quarter', y: 'vacancy' }] }),
-    'mf-rent': (D) => ({ kind: 'q', label: 'Apartment rent growth', yFmt: (v) => (v > 0 ? '+' : '') + d3.format('.1f')(v) + '%', height: 210, zero: true,
+    'mf-rent': (D) => ({ kind: 'q', label: 'Apartment rent growth', yFmt: (v) => sign(v, d3.format('.1f')(Math.abs(v))) + '%', height: 210, zero: true,
       series: [{ name: 'Rent growth', color: COLORS[0], rows: D.multifamily, x: 'quarter', y: 'rent_yoy' }] }),
     'dc': (D) => ({ kind: 'h', label: 'Data center vacancy', yFmt: pctAx, height: 200, bars: true, zero: true,
       series: [{ name: 'Vacancy', color: COLORS[0], rows: D.datacenter, x: 'period', y: 'vacancy' }] }),

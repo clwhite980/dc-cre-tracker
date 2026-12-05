@@ -57,7 +57,7 @@ try {
   if (-not (Test-Path .git)) { git init -b main | Out-Null; Check 'git init' }
   git add -A; Check 'git add'
   git diff --cached --quiet
-  if ($LASTEXITCODE -ne 0) { git commit -m "DC CRE Tracker website" | Out-Null; Check 'git commit' }
+  if ($LASTEXITCODE -ne 0) { git commit -m "Update DC CRE Tracker website" | Out-Null; Check 'git commit' }
   gh repo view "$GhUser/$RepoName" 2>$null | Out-Null
   if ($LASTEXITCODE -ne 0) {
     gh repo create $RepoName --public --source . --remote origin --description "DC Metro commercial real estate tracker"
@@ -100,6 +100,11 @@ try {
 
   # 5. Publish
   Say "Step 5 of 5: uploading the code and publishing the site"
+  git ls-remote --exit-code --heads origin main 2>$null | Out-Null
+  if ($LASTEXITCODE -eq 0) {
+    # bring in the weekly data refreshes GitHub saved since the last upload
+    git pull --rebase origin main; Check 'Downloading the latest data from GitHub'
+  }
   git push -u origin main; Check 'git push'
   Start-Sleep -Seconds 8
   $runId = (gh run list --repo "$GhUser/$RepoName" --workflow deploy.yml --limit 1 --json databaseId --jq '.[0].databaseId')
