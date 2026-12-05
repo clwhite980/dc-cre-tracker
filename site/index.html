@@ -11,6 +11,9 @@
 <meta property="og:description" content="Office, industrial, multifamily and data center stats for Washington DC, Northern Virginia and Suburban Maryland, with weekly economic data and commentary by Christian White.">
 <meta property="og:url" content="https://jolly-cliff-0b5296a1e.5.azurestaticapps.net/">
 <meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/style.css">
 <script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js" defer></script>
 <script src="assets/app.js" defer></script>
@@ -18,35 +21,25 @@
 <body>
 <div class="cre">
   <header id="top">
-    <p class="cre-eyebrow">Washington, DC · Northern Virginia · Suburban Maryland</p>
+    <div class="mast">
+      <div class="lines" aria-label="Markets tracked: Washington DC, Northern Virginia, Suburban Maryland">
+        <span class="bullet dc" title="Washington, DC">DC</span><span class="bullet va" title="Northern Virginia">VA</span><span class="bullet md" title="Suburban Maryland">MD</span>
+      </div>
+      <div class="who"><b>Christian White</b>, Finance at James Madison University</div>
+    </div>
     <h1 class="cre-title">DC Metro Commercial Real Estate Tracker</h1>
-    <p class="cre-byline">By Christian White · Finance, James Madison University</p>
-    <p class="cre-lede">Office vacancy stands at <b data-k="office_latest|market=Northern Virginia|vacancy|pct">—</b> in Northern Virginia, <b data-k="office_latest|market=Washington DC|vacancy|pct">—</b> in the District and <b data-k="office_latest|market=Suburban Maryland|vacancy|pct">—</b> in Suburban Maryland. The region has <b data-k="macro_latest||federal_jobs|k">—</b> federal jobs, a change of <b data-k="macro_latest||federal_change_since_dec24|signedk">—</b> since December 2024, and Northern Virginia data center vacancy is just <b data-k="dc_latest||vacancy|pct">—</b>.</p>
+    <p class="cre-lede">Office vacancy stands at <b data-k="office_latest|market=Northern Virginia|vacancy|pct">—</b> in Northern Virginia, <b data-k="office_latest|market=Washington DC|vacancy|pct">—</b> in the District and <b data-k="office_latest|market=Suburban Maryland|vacancy|pct">—</b> in Suburban Maryland. The region has <span data-k="macro_latest||federal_jobs|k">—</span> federal jobs, a change of <span data-k="macro_latest||federal_change_since_dec24|signedk">—</span> since December 2024, and Northern Virginia data center vacancy is just <span data-k="dc_latest||vacancy|pct">—</span>.</p>
+    <figure class="hero" aria-label="Office vacancy by quarter in each market">
+      <div class="cre-chart" data-chart="hero"></div>
+      <figcaption class="hero-cap">Office vacancy by quarter, CBRE. Each line is a market; each stop is a quarter.</figcaption>
+    </figure>
   </header>
 
-  <section id="pulse" aria-label="Regional pulse">
-    <div class="cre-grid">
-      <div class="cre-card">
-        <div class="cre-card-h">Federal jobs, DC metro</div>
-        <div class="cre-big" data-k="macro_latest||federal_jobs|k">—</div>
-        <div class="cre-sub"><span data-k="macro_latest||federal_change_since_dec24|signedk" data-good="up">—</span> since Dec 2024 · <span data-k="macro_latest||federal_month|month">—</span></div>
-      </div>
-      <div class="cre-card">
-        <div class="cre-card-h">Total jobs, DC metro</div>
-        <div class="cre-big" data-k="macro_latest||nonfarm_jobs|k">—</div>
-        <div class="cre-sub"><span data-k="macro_latest||nonfarm_change_yoy|signedk" data-good="up">—</span> vs <span data-k="macro_latest||nonfarm_base_month|month">—</span> · <span data-k="macro_latest||nonfarm_month|month">—</span></div>
-      </div>
-      <div class="cre-card">
-        <div class="cre-card-h">Unemployment, DC metro</div>
-        <div class="cre-big" data-k="macro_latest||unemployment|pct">—</div>
-        <div class="cre-sub"><span data-k="macro_latest||unemployment_change_yoy_pts|pts" data-good="down">—</span> pts vs <span data-k="macro_latest||unemployment_base_month|month">—</span> · <span data-k="macro_latest||unemployment_month|month">—</span></div>
-      </div>
-      <div class="cre-card">
-        <div class="cre-card-h">10-year Treasury yield</div>
-        <div class="cre-big" data-k="weekly_latest|series=treasury_10y|value|pct2">—</div>
-        <div class="cre-sub"><span data-k="weekly_latest|series=treasury_10y|change_bps|bps" data-good="down">—</span> on the week · <span data-k="weekly_latest|series=treasury_10y|change_yoy_bps|bps" data-good="down">—</span> on the year</div>
-      </div>
-    </div>
+  <section class="pulse" id="pulse" aria-label="Regional pulse">
+    <div class="stat"><div class="k">Federal jobs, DC metro</div><div class="v" data-k="macro_latest||federal_jobs|k">—</div><div class="s"><span data-k="macro_latest||federal_change_since_dec24|signedk" data-good="up">—</span> since Dec 2024</div></div>
+    <div class="stat"><div class="k">Total jobs, DC metro</div><div class="v" data-k="macro_latest||nonfarm_jobs|k">—</div><div class="s"><span data-k="macro_latest||nonfarm_change_yoy|signedk" data-good="up">—</span> vs <span data-k="macro_latest||nonfarm_base_month|month">—</span></div></div>
+    <div class="stat"><div class="k">Unemployment, DC metro</div><div class="v" data-k="macro_latest||unemployment|pct">—</div><div class="s"><span data-k="macro_latest||unemployment_change_yoy_pts|pts" data-good="down">—</span> pts vs <span data-k="macro_latest||unemployment_base_month|month">—</span></div></div>
+    <div class="stat"><div class="k">10-year Treasury</div><div class="v" data-k="weekly_latest|series=treasury_10y|value|pct2">—</div><div class="s"><span data-k="weekly_latest|series=treasury_10y|change_yoy_bps|bps" data-good="down">—</span> over the year</div></div>
   </section>
 
   <nav class="cre-tabs" role="tablist" aria-label="Sections">
@@ -67,7 +60,7 @@
     <div class="cre-archive" id="take-archive"></div>
 
     <h2 class="cre-h2">This week’s numbers</h2>
-    <div class="cre-grid">
+    <div class="cre-grid3">
       <div class="cre-card">
         <div class="cre-card-h">10-year Treasury yield</div>
         <div class="cre-big" data-k="weekly_latest|series=treasury_10y|value|pct2">—</div>
@@ -108,7 +101,7 @@
     <div class="cre-grid2 gap-top">
       <div class="cre-card">
         <h3 class="cre-h3">Rates, weekly</h3>
-        <div class="cre-legend"><span><i class="cre-sw c0"></i>10-yr Treasury</span><span><i class="cre-sw c3"></i>30-yr mortgage</span></div>
+        <div class="cre-legend"><span><i class="cre-sw c3"></i>10-yr Treasury</span><span><i class="cre-sw c4"></i>30-yr mortgage</span></div>
         <div class="cre-chart" data-chart="wk-rates"></div>
         <p class="cre-note">The 10-year yield is the base most CRE loans and cap rates are priced off. When it rises, property values come under pressure.</p>
       </div>
@@ -241,7 +234,7 @@
       <div class="cre-card"><div class="cre-card-h">U.S. unemployment</div><div class="cre-big" data-k="national_latest||us_unemployment|pct">—</div><div class="cre-sub"><span data-k="national_latest||us_unemployment_change_yoy_pts|pts" data-good="down">—</span> pts over 12 months · <span data-k="national_latest||us_unemployment_month|month">—</span></div></div>
     </div>
     <div class="cre-grid2 gap-top">
-      <div class="cre-card"><h3 class="cre-h3">Short vs long rates</h3><div class="cre-legend"><span><i class="cre-sw c0"></i>Fed funds</span><span><i class="cre-sw c1"></i>10-yr Treasury</span></div><div class="cre-chart" data-chart="nat-rates"></div></div>
+      <div class="cre-card"><h3 class="cre-h3">Short vs long rates</h3><div class="cre-legend"><span><i class="cre-sw c4"></i>Fed funds</span><span><i class="cre-sw c3"></i>10-yr Treasury</span></div><div class="cre-chart" data-chart="nat-rates"></div></div>
       <div class="cre-card"><h3 class="cre-h3">Inflation, year over year</h3><div class="cre-chart" data-chart="cpi"></div></div>
     </div>
     <div class="cre-card gap-top">
@@ -263,6 +256,7 @@
     </ul>
   </details>
   <footer class="cre-foot">
+    <span class="lines" aria-hidden="true"><span class="bullet sm dc"></span><span class="bullet sm va"></span><span class="bullet sm md"></span></span>
     <p>Built by Christian White. Data last refreshed <span id="refreshed">—</span>.</p>
   </footer>
 </div>

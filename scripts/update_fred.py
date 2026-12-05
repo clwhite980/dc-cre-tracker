@@ -23,10 +23,13 @@ URL = "https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}&cosd={start}"
 def fetch(sid, start):
     """Return [(date_str, float_or_None), ...] for one FRED series."""
     last_err = None
-    for attempt in range(4):
+    for attempt in range(2):
         try:
-            req = urllib.request.Request(URL.format(sid=sid, start=start), headers={"User-Agent": "dc-cre-tracker/1.0"})
-            with urllib.request.urlopen(req, timeout=60) as r:
+            print(f"  fetching {sid} ...", flush=True)
+            req = urllib.request.Request(URL.format(sid=sid, start=start), headers={
+                "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36 dc-cre-tracker",
+                "Accept": "text/csv,*/*"})
+            with urllib.request.urlopen(req, timeout=20) as r:
                 text = r.read().decode("utf-8")
             rows = list(csv.reader(io.StringIO(text)))
             out = []
@@ -38,7 +41,8 @@ def fetch(sid, start):
             return out
         except Exception as e:  # network hiccup: wait and retry
             last_err = e
-            time.sleep(5 * (attempt + 1))
+            print(f"  {sid} failed: {e}", flush=True)
+            time.sleep(3)
     raise RuntimeError(f"Could not fetch {sid}: {last_err}")
 
 
@@ -73,10 +77,7 @@ def months_from(start_year):
             y, m = y + 1, 1
 
 
-def main():
-    changed = False
-
-    # Weekly series: rolling ~13 months.
+def build_weekly():
     start = (dt.date.today() - dt.timedelta(days=396)).isoformat()
     weekly_ids = [
         ("treasury_10y", "WGS10YR", None), ("mortgage_30y", "MORTGAGE30US", None),
@@ -91,34 +92,45 @@ def main():
                 continue
             v = int(round(v)) if kind == "int" else (round(v, kind) if isinstance(kind, int) else v)
             weekly.append({"series": name, "date": d, "value": v})
-    changed |= write("weekly", weekly)
+    return weekly
 
-    # National monthly series since 2024.
+
+def build_national():
     ff = by_month("FEDFUNDS", "2024-01-01")
     cpi = by_month("CPIAUCSL", "2024-01-01")
     pay = by_month("PAYEMS", "2024-01-01", as_int=True)
     ur = by_month("UNRATE", "2024-01-01")
-    national = [{"month": m, "fed_funds": ff.get(m), "cpi": cpi.get(m), "payrolls_k": pay.get(m), "us_unemployment": ur.get(m)}
-                for m in months_from(2024) if any(s.get(m) is not None for s in (ff, cpi, pay, ur))]
-    changed |= write("national", national)
+    return [{"month": m, "fed_funds": ff.get(m), "cpi": cpi.get(m), "payrolls_k": pay.get(m), "us_unemployment": ur.get(m)}
+            for m in months_from(2024) if any(s.get(m) is not None for s in (ff, cpi, pay, ur))]
 
-    # DC metro monthly series since 2024.
+
+def build_macro():
     gs10 = by_month("GS10", "2024-01-01")
     dcu = by_month("WASH911URN", "2024-01-01")
     dcn = by_month("WASH911NA", "2024-01-01")
     dcf = by_month("SMU11479009091000001SA", "2024-01-01", rnd=1)
-    macro = [{"month": m, "treasury_10y": gs10.get(m), "dc_unemployment": dcu.get(m), "dc_nonfarm_k": dcn.get(m), "dc_federal_k": dcf.get(m)}
-             for m in months_from(2024) if any(s.get(m) is not None for s in (gs10, dcu, dcn, dcf))]
-    changed |= write("macro", macro)
+    return [{"month": m, "treasury_10y": gs10.get(m), "dc_unemployment": dcu.get(m), "dc_nonfarm_k": dcn.get(m), "dc_federal_k": dcf.get(m)}
+            for m in months_from(2024) if any(s.get(m) is not None for s in (gs10, dcu, dcn, dcf))]
 
-    # CRE loan delinquency, quarterly since 2019.
-    dq = [{"quarter": f"{d[:4]}-Q{(int(d[5:7]) - 1) // 3 + 1}", "delinquency": v}
-          for d, v in fetch("DRCRELEXFACBS", "2019-01-01") if v is not None]
-    changed |= write("cre_delinquency", dq)
 
+def build_delinquency():
+    return [{"quarter": f"{d[:4]}-Q{(int(d[5:7]) - 1) // 3 + 1}", "delinquency": v}
+            for d, v in fetch("DRCRELEXFACBS", "2019-01-01") if v is not None]
+
+
+def main():
+    changed, failed = False, []
+    for name, build in [("weekly", build_weekly), ("national", build_national),
+                        ("macro", build_macro), ("cre_delinquency", build_delinquency)]:
+        print(f"{name}:", flush=True)
+        try:
+            changed |= write(name, build())
+        except Exception as e:  # keep the existing file if FRED can't be reached
+            failed.append(name)
+            print(f"kept the existing {name}.json ({e})", flush=True)
     if changed:
         (DATA / "meta.json").write_text(json.dumps({"refreshed": dt.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")}))
-    return 0
+    return 1 if len(failed) == 4 else 0
 
 
 if __name__ == "__main__":
