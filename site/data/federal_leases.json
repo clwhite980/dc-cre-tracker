@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-04",
+ "as_of": "2026-12-11",
  "buckets": [
   "Past due",
   "Rest of 2026",
@@ -32,16 +32,16 @@
   {
    "market": "Northern Virginia",
    "bucket": "Past due",
-   "leases": 17,
-   "buildings": 17,
-   "building_rsf": 1053366
+   "leases": 18,
+   "buildings": 18,
+   "building_rsf": 1739451
   },
   {
    "market": "Northern Virginia",
    "bucket": "Rest of 2026",
-   "leases": 4,
-   "buildings": 4,
-   "building_rsf": 1501994
+   "leases": 3,
+   "buildings": 3,
+   "building_rsf": 815909
   },
   {
    "market": "Northern Virginia",
@@ -88,16 +88,16 @@
   {
    "market": "Suburban Maryland",
    "bucket": "Past due",
-   "leases": 5,
-   "buildings": 5,
-   "building_rsf": 185697
+   "leases": 6,
+   "buildings": 6,
+   "building_rsf": 277222
   },
   {
    "market": "Suburban Maryland",
    "bucket": "Rest of 2026",
-   "leases": 2,
-   "buildings": 2,
-   "building_rsf": 105756
+   "leases": 1,
+   "buildings": 1,
+   "building_rsf": 14231
   },
   {
    "market": "Suburban Maryland",
