@@ -1,0 +1,311 @@
+{
+ "as_of": "2026-12-04",
+ "buckets": [
+  "Past due",
+  "Rest of 2026",
+  "2027",
+  "2028",
+  "2029",
+  "2030",
+  "2031",
+  "2032+"
+ ],
+ "horizon": "2028-12-31",
+ "totals": {
+  "Washington DC": {
+   "leases": 147,
+   "buildings": 89,
+   "building_rsf": 14547756
+  },
+  "Northern Virginia": {
+   "leases": 180,
+   "buildings": 143,
+   "building_rsf": 15903443
+  },
+  "Suburban Maryland": {
+   "leases": 99,
+   "buildings": 91,
+   "building_rsf": 9891572
+  }
+ },
+ "by_year": [
+  {
+   "market": "Northern Virginia",
+   "bucket": "Past due",
+   "leases": 17,
+   "buildings": 17,
+   "building_rsf": 1053366
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "Rest of 2026",
+   "leases": 4,
+   "buildings": 4,
+   "building_rsf": 1501994
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2027",
+   "leases": 17,
+   "buildings": 15,
+   "building_rsf": 986675
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2028",
+   "leases": 20,
+   "buildings": 18,
+   "building_rsf": 2152582
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2029",
+   "leases": 20,
+   "buildings": 19,
+   "building_rsf": 3385556
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2030",
+   "leases": 13,
+   "buildings": 12,
+   "building_rsf": 1194351
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2031",
+   "leases": 10,
+   "buildings": 10,
+   "building_rsf": 1239488
+  },
+  {
+   "market": "Northern Virginia",
+   "bucket": "2032+",
+   "leases": 79,
+   "buildings": 67,
+   "building_rsf": 7029593
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "Past due",
+   "leases": 5,
+   "buildings": 5,
+   "building_rsf": 185697
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "Rest of 2026",
+   "leases": 2,
+   "buildings": 2,
+   "building_rsf": 105756
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2027",
+   "leases": 8,
+   "buildings": 8,
+   "building_rsf": 932544
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2028",
+   "leases": 15,
+   "buildings": 13,
+   "building_rsf": 1749164
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2029",
+   "leases": 6,
+   "buildings": 6,
+   "building_rsf": 682430
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2030",
+   "leases": 7,
+   "buildings": 7,
+   "building_rsf": 1267018
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2031",
+   "leases": 6,
+   "buildings": 6,
+   "building_rsf": 267091
+  },
+  {
+   "market": "Suburban Maryland",
+   "bucket": "2032+",
+   "leases": 50,
+   "buildings": 48,
+   "building_rsf": 5287265
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "Past due",
+   "leases": 22,
+   "buildings": 18,
+   "building_rsf": 3331365
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "Rest of 2026",
+   "leases": 1,
+   "buildings": 1,
+   "building_rsf": 186240
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2027",
+   "leases": 23,
+   "buildings": 19,
+   "building_rsf": 3221259
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2028",
+   "leases": 9,
+   "buildings": 9,
+   "building_rsf": 2177077
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2029",
+   "leases": 15,
+   "buildings": 13,
+   "building_rsf": 1102541
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2030",
+   "leases": 7,
+   "buildings": 7,
+   "building_rsf": 1074083
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2031",
+   "leases": 3,
+   "buildings": 3,
+   "building_rsf": 477910
+  },
+  {
+   "market": "Washington DC",
+   "bucket": "2032+",
+   "leases": 67,
+   "buildings": 45,
+   "building_rsf": 8410184
+  }
+ ],
+ "top": [
+  {
+   "market": "Northern Virginia",
+   "name": "Founder's Square",
+   "address": "675 N Randolph St",
+   "city": "Arlington",
+   "building_rsf": 708040,
+   "expires": "2026-12-22",
+   "leases": 1
+  },
+  {
+   "market": "Northern Virginia",
+   "name": "Defense Health Headquarters",
+   "address": "7700 Arlington Blvd",
+   "city": "Falls Church",
+   "building_rsf": 686085,
+   "expires": "2026-12-04",
+   "leases": 1
+  },
+  {
+   "market": "Washington DC",
+   "name": "2 Indep Square",
+   "address": "300 E St SW",
+   "city": "Washington",
+   "building_rsf": 600802,
+   "expires": "2028-08-03",
+   "leases": 1
+  },
+  {
+   "market": "Washington DC",
+   "name": "Two Constitution Square",
+   "address": "145 N Street, NE",
+   "city": "Washington",
+   "building_rsf": 575790,
+   "expires": "2026-05-31",
+   "leases": 2
+  },
+  {
+   "market": "Washington DC",
+   "name": "Constitution Center",
+   "address": "400 7th St SW",
+   "city": "Washington",
+   "building_rsf": 561458,
+   "expires": "2026-06-30",
+   "leases": 1
+  },
+  {
+   "market": "Northern Virginia",
+   "name": "Zachary Taylor",
+   "address": "2530 Crystal Dr",
+   "city": "Arlington",
+   "building_rsf": 558187,
+   "expires": "2028-04-30",
+   "leases": 1
+  },
+  {
+   "market": "Washington DC",
+   "name": "1800 G Street N W",
+   "address": "1800 G St NW",
+   "city": "Washington",
+   "building_rsf": 517044,
+   "expires": "2026-05-31",
+   "leases": 2
+  },
+  {
+   "market": "Suburban Maryland",
+   "name": "Ss Metro Ctr 3",
+   "address": "1315 E West Hwy",
+   "city": "Silver Spring",
+   "building_rsf": 512774,
+   "expires": "2028-12-31",
+   "leases": 1
+  },
+  {
+   "market": "Northern Virginia",
+   "name": "Lincoln Place",
+   "address": "600 Army Navy Dr",
+   "city": "Arlington",
+   "building_rsf": 511597,
+   "expires": "2028-09-30",
+   "leases": 1
+  },
+  {
+   "market": "Washington DC",
+   "name": "Potomac Center North",
+   "address": "500 12th St SW",
+   "city": "Washington",
+   "building_rsf": 502997,
+   "expires": "2027-01-16",
+   "leases": 2
+  },
+  {
+   "market": "Washington DC",
+   "name": "450 Liberty Square",
+   "address": "450 5th St NW",
+   "city": "Washington",
+   "building_rsf": 477473,
+   "expires": "2027-07-11",
+   "leases": 1
+  },
+  {
+   "market": "Washington DC",
+   "name": "600 19th St. NW",
+   "address": "600 19th St NW",
+   "city": "Washington",
+   "building_rsf": 463151,
+   "expires": "2028-09-29",
+   "leases": 1
+  }
+ ]
+}

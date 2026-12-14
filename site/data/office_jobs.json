@@ -1,0 +1,566 @@
+[
+ {
+  "month": "2019-01",
+  "prof_business_k": 765.6,
+  "financial_k": 159.4,
+  "information_k": 75.4
+ },
+ {
+  "month": "2019-02",
+  "prof_business_k": 768.2,
+  "financial_k": 159.7,
+  "information_k": 75.8
+ },
+ {
+  "month": "2019-03",
+  "prof_business_k": 770.1,
+  "financial_k": 160.0,
+  "information_k": 76.1
+ },
+ {
+  "month": "2019-04",
+  "prof_business_k": 772.0,
+  "financial_k": 160.4,
+  "information_k": 75.3
+ },
+ {
+  "month": "2019-05",
+  "prof_business_k": 774.3,
+  "financial_k": 160.5,
+  "information_k": 75.7
+ },
+ {
+  "month": "2019-06",
+  "prof_business_k": 778.7,
+  "financial_k": 161.1,
+  "information_k": 76.6
+ },
+ {
+  "month": "2019-07",
+  "prof_business_k": 778.0,
+  "financial_k": 160.7,
+  "information_k": 76.3
+ },
+ {
+  "month": "2019-08",
+  "prof_business_k": 778.8,
+  "financial_k": 160.6,
+  "information_k": 76.3
+ },
+ {
+  "month": "2019-09",
+  "prof_business_k": 779.8,
+  "financial_k": 160.4,
+  "information_k": 76.3
+ },
+ {
+  "month": "2019-10",
+  "prof_business_k": 782.0,
+  "financial_k": 161.2,
+  "information_k": 76.7
+ },
+ {
+  "month": "2019-11",
+  "prof_business_k": 784.2,
+  "financial_k": 161.8,
+  "information_k": 77.1
+ },
+ {
+  "month": "2019-12",
+  "prof_business_k": 785.2,
+  "financial_k": 161.3,
+  "information_k": 77.0
+ },
+ {
+  "month": "2020-01",
+  "prof_business_k": 785.9,
+  "financial_k": 160.7,
+  "information_k": 77.1
+ },
+ {
+  "month": "2020-02",
+  "prof_business_k": 785.9,
+  "financial_k": 160.4,
+  "information_k": 76.9
+ },
+ {
+  "month": "2020-03",
+  "prof_business_k": 786.4,
+  "financial_k": 160.1,
+  "information_k": 77.3
+ },
+ {
+  "month": "2020-04",
+  "prof_business_k": 750.8,
+  "financial_k": 154.4,
+  "information_k": 73.5
+ },
+ {
+  "month": "2020-05",
+  "prof_business_k": 751.1,
+  "financial_k": 154.1,
+  "information_k": 73.2
+ },
+ {
+  "month": "2020-06",
+  "prof_business_k": 749.1,
+  "financial_k": 153.8,
+  "information_k": 73.1
+ },
+ {
+  "month": "2020-07",
+  "prof_business_k": 757.1,
+  "financial_k": 153.9,
+  "information_k": 73.3
+ },
+ {
+  "month": "2020-08",
+  "prof_business_k": 760.8,
+  "financial_k": 154.5,
+  "information_k": 73.6
+ },
+ {
+  "month": "2020-09",
+  "prof_business_k": 763.9,
+  "financial_k": 154.5,
+  "information_k": 74.4
+ },
+ {
+  "month": "2020-10",
+  "prof_business_k": 765.6,
+  "financial_k": 155.6,
+  "information_k": 74.0
+ },
+ {
+  "month": "2020-11",
+  "prof_business_k": 766.1,
+  "financial_k": 155.4,
+  "information_k": 73.8
+ },
+ {
+  "month": "2020-12",
+  "prof_business_k": 769.5,
+  "financial_k": 155.7,
+  "information_k": 74.0
+ },
+ {
+  "month": "2021-01",
+  "prof_business_k": 772.4,
+  "financial_k": 155.6,
+  "information_k": 74.6
+ },
+ {
+  "month": "2021-02",
+  "prof_business_k": 772.2,
+  "financial_k": 155.9,
+  "information_k": 74.9
+ },
+ {
+  "month": "2021-03",
+  "prof_business_k": 777.5,
+  "financial_k": 156.3,
+  "information_k": 75.1
+ },
+ {
+  "month": "2021-04",
+  "prof_business_k": 779.0,
+  "financial_k": 156.2,
+  "information_k": 75.4
+ },
+ {
+  "month": "2021-05",
+  "prof_business_k": 782.1,
+  "financial_k": 156.1,
+  "information_k": 76.1
+ },
+ {
+  "month": "2021-06",
+  "prof_business_k": 780.5,
+  "financial_k": 155.6,
+  "information_k": 76.4
+ },
+ {
+  "month": "2021-07",
+  "prof_business_k": 781.7,
+  "financial_k": 155.9,
+  "information_k": 77.1
+ },
+ {
+  "month": "2021-08",
+  "prof_business_k": 783.2,
+  "financial_k": 155.5,
+  "information_k": 77.3
+ },
+ {
+  "month": "2021-09",
+  "prof_business_k": 786.5,
+  "financial_k": 154.4,
+  "information_k": 77.6
+ },
+ {
+  "month": "2021-10",
+  "prof_business_k": 793.7,
+  "financial_k": 154.9,
+  "information_k": 78.6
+ },
+ {
+  "month": "2021-11",
+  "prof_business_k": 795.6,
+  "financial_k": 154.9,
+  "information_k": 78.8
+ },
+ {
+  "month": "2021-12",
+  "prof_business_k": 797.3,
+  "financial_k": 155.7,
+  "information_k": 79.2
+ },
+ {
+  "month": "2022-01",
+  "prof_business_k": 793.7,
+  "financial_k": 153.8,
+  "information_k": 79.2
+ },
+ {
+  "month": "2022-02",
+  "prof_business_k": 798.2,
+  "financial_k": 153.9,
+  "information_k": 79.7
+ },
+ {
+  "month": "2022-03",
+  "prof_business_k": 797.9,
+  "financial_k": 153.1,
+  "information_k": 80.3
+ },
+ {
+  "month": "2022-04",
+  "prof_business_k": 802.1,
+  "financial_k": 153.1,
+  "information_k": 80.8
+ },
+ {
+  "month": "2022-05",
+  "prof_business_k": 803.9,
+  "financial_k": 153.4,
+  "information_k": 80.8
+ },
+ {
+  "month": "2022-06",
+  "prof_business_k": 801.8,
+  "financial_k": 152.9,
+  "information_k": 81.1
+ },
+ {
+  "month": "2022-07",
+  "prof_business_k": 809.2,
+  "financial_k": 153.6,
+  "information_k": 81.3
+ },
+ {
+  "month": "2022-08",
+  "prof_business_k": 811.1,
+  "financial_k": 153.9,
+  "information_k": 82.1
+ },
+ {
+  "month": "2022-09",
+  "prof_business_k": 811.7,
+  "financial_k": 155.1,
+  "information_k": 82.3
+ },
+ {
+  "month": "2022-10",
+  "prof_business_k": 811.2,
+  "financial_k": 155.4,
+  "information_k": 82.2
+ },
+ {
+  "month": "2022-11",
+  "prof_business_k": 811.7,
+  "financial_k": 155.3,
+  "information_k": 82.5
+ },
+ {
+  "month": "2022-12",
+  "prof_business_k": 810.1,
+  "financial_k": 154.8,
+  "information_k": 82.3
+ },
+ {
+  "month": "2023-01",
+  "prof_business_k": 813.8,
+  "financial_k": 155.2,
+  "information_k": 82.0
+ },
+ {
+  "month": "2023-02",
+  "prof_business_k": 815.2,
+  "financial_k": 154.7,
+  "information_k": 81.8
+ },
+ {
+  "month": "2023-03",
+  "prof_business_k": 815.3,
+  "financial_k": 155.3,
+  "information_k": 81.7
+ },
+ {
+  "month": "2023-04",
+  "prof_business_k": 817.1,
+  "financial_k": 155.8,
+  "information_k": 81.9
+ },
+ {
+  "month": "2023-05",
+  "prof_business_k": 816.2,
+  "financial_k": 155.8,
+  "information_k": 81.8
+ },
+ {
+  "month": "2023-06",
+  "prof_business_k": 818.3,
+  "financial_k": 155.9,
+  "information_k": 81.4
+ },
+ {
+  "month": "2023-07",
+  "prof_business_k": 815.3,
+  "financial_k": 153.1,
+  "information_k": 80.7
+ },
+ {
+  "month": "2023-08",
+  "prof_business_k": 814.8,
+  "financial_k": 153.3,
+  "information_k": 80.5
+ },
+ {
+  "month": "2023-09",
+  "prof_business_k": 813.5,
+  "financial_k": 153.2,
+  "information_k": 80.6
+ },
+ {
+  "month": "2023-10",
+  "prof_business_k": 812.5,
+  "financial_k": 152.9,
+  "information_k": 80.5
+ },
+ {
+  "month": "2023-11",
+  "prof_business_k": 811.1,
+  "financial_k": 152.7,
+  "information_k": 80.5
+ },
+ {
+  "month": "2023-12",
+  "prof_business_k": 810.4,
+  "financial_k": 153.1,
+  "information_k": 80.8
+ },
+ {
+  "month": "2024-01",
+  "prof_business_k": 811.3,
+  "financial_k": 153.6,
+  "information_k": 81.1
+ },
+ {
+  "month": "2024-02",
+  "prof_business_k": 811.9,
+  "financial_k": 153.5,
+  "information_k": 81.0
+ },
+ {
+  "month": "2024-03",
+  "prof_business_k": 812.4,
+  "financial_k": 154.0,
+  "information_k": 81.2
+ },
+ {
+  "month": "2024-04",
+  "prof_business_k": 810.4,
+  "financial_k": 153.8,
+  "information_k": 81.0
+ },
+ {
+  "month": "2024-05",
+  "prof_business_k": 810.4,
+  "financial_k": 153.6,
+  "information_k": 81.1
+ },
+ {
+  "month": "2024-06",
+  "prof_business_k": 810.8,
+  "financial_k": 154.1,
+  "information_k": 81.4
+ },
+ {
+  "month": "2024-07",
+  "prof_business_k": 811.7,
+  "financial_k": 153.9,
+  "information_k": 82.2
+ },
+ {
+  "month": "2024-08",
+  "prof_business_k": 811.7,
+  "financial_k": 153.8,
+  "information_k": 82.0
+ },
+ {
+  "month": "2024-09",
+  "prof_business_k": 813.3,
+  "financial_k": 154.2,
+  "information_k": 82.2
+ },
+ {
+  "month": "2024-10",
+  "prof_business_k": 812.5,
+  "financial_k": 153.9,
+  "information_k": 82.4
+ },
+ {
+  "month": "2024-11",
+  "prof_business_k": 811.4,
+  "financial_k": 154.0,
+  "information_k": 82.5
+ },
+ {
+  "month": "2024-12",
+  "prof_business_k": 810.9,
+  "financial_k": 154.3,
+  "information_k": 82.3
+ },
+ {
+  "month": "2025-01",
+  "prof_business_k": 810.5,
+  "financial_k": 155.1,
+  "information_k": 82.7
+ },
+ {
+  "month": "2025-02",
+  "prof_business_k": 808.5,
+  "financial_k": 154.2,
+  "information_k": 82.6
+ },
+ {
+  "month": "2025-03",
+  "prof_business_k": 805.8,
+  "financial_k": 154.1,
+  "information_k": 82.6
+ },
+ {
+  "month": "2025-04",
+  "prof_business_k": 801.4,
+  "financial_k": 154.3,
+  "information_k": 81.9
+ },
+ {
+  "month": "2025-05",
+  "prof_business_k": 800.3,
+  "financial_k": 154.5,
+  "information_k": 82.3
+ },
+ {
+  "month": "2025-06",
+  "prof_business_k": 795.8,
+  "financial_k": 155.1,
+  "information_k": 82.9
+ },
+ {
+  "month": "2025-07",
+  "prof_business_k": 791.9,
+  "financial_k": 154.1,
+  "information_k": 82.4
+ },
+ {
+  "month": "2025-08",
+  "prof_business_k": 788.6,
+  "financial_k": 153.8,
+  "information_k": 82.4
+ },
+ {
+  "month": "2025-09",
+  "prof_business_k": 785.2,
+  "financial_k": 153.6,
+  "information_k": 82.1
+ },
+ {
+  "month": "2025-10",
+  "prof_business_k": 781.2,
+  "financial_k": 153.2,
+  "information_k": 81.8
+ },
+ {
+  "month": "2025-11",
+  "prof_business_k": 780.2,
+  "financial_k": 153.1,
+  "information_k": 81.6
+ },
+ {
+  "month": "2025-12",
+  "prof_business_k": 781.3,
+  "financial_k": 152.8,
+  "information_k": 82.3
+ },
+ {
+  "month": "2026-01",
+  "prof_business_k": 773.3,
+  "financial_k": 152.4,
+  "information_k": 78.8
+ },
+ {
+  "month": "2026-02",
+  "prof_business_k": 768.7,
+  "financial_k": 153.2,
+  "information_k": 77.6
+ },
+ {
+  "month": "2026-03",
+  "prof_business_k": 770.4,
+  "financial_k": 153.4,
+  "information_k": 78.1
+ },
+ {
+  "month": "2026-04",
+  "prof_business_k": 771.0,
+  "financial_k": 152.5,
+  "information_k": 78.3
+ },
+ {
+  "month": "2026-05",
+  "prof_business_k": 767.5,
+  "financial_k": 152.2,
+  "information_k": 78.4
+ },
+ {
+  "month": "2026-06",
+  "prof_business_k": 771.0,
+  "financial_k": 151.9,
+  "information_k": 78.1
+ },
+ {
+  "month": "2026-07",
+  "prof_business_k": 772.7,
+  "financial_k": 152.7,
+  "information_k": 78.2
+ },
+ {
+  "month": "2026-08",
+  "prof_business_k": 768.8,
+  "financial_k": 152.1,
+  "information_k": 77.9
+ },
+ {
+  "month": "2026-09",
+  "prof_business_k": 770.5,
+  "financial_k": 151.8,
+  "information_k": 77.8
+ },
+ {
+  "month": "2026-10",
+  "prof_business_k": 772.3,
+  "financial_k": 152.3,
+  "information_k": 77.6
+ }
+]

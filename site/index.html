@@ -25,7 +25,7 @@
       <div class="lines" aria-label="Markets tracked: Washington DC, Northern Virginia, Suburban Maryland">
         <span class="bullet dc" title="Washington, DC">DC</span><span class="bullet va" title="Northern Virginia">VA</span><span class="bullet md" title="Suburban Maryland">MD</span>
       </div>
-      <div class="who"><b>Christian White</b>, Finance at James Madison University</div>
+      <div class="who"><span class="live" id="live-pill"><i></i>Updated weekly</span><b>Christian White</b>, Finance at James Madison University</div>
     </div>
     <h1 class="cre-title">DC Metro Commercial Real Estate Tracker</h1>
     <p class="cre-lede">Office vacancy stands at <b data-k="office_latest|market=Northern Virginia|vacancy|pct">—</b> in Northern Virginia, <b data-k="office_latest|market=Washington DC|vacancy|pct">—</b> in the District and <b data-k="office_latest|market=Suburban Maryland|vacancy|pct">—</b> in Suburban Maryland. The region has <span data-k="macro_latest||federal_jobs|k">—</span> federal jobs, a change of <span data-k="macro_latest||federal_change_since_dec24|signedk">—</span> since December 2024, and Northern Virginia data center vacancy is just <span data-k="dc_latest||vacancy|pct">—</span>.</p>
@@ -44,6 +44,7 @@
 
   <nav class="cre-tabs" role="tablist" aria-label="Sections">
     <button class="cre-tab" role="tab" data-tab="weekly" aria-selected="true">This week</button>
+    <button class="cre-tab" role="tab" data-tab="outlook" aria-selected="false">Outlook</button>
     <button class="cre-tab" role="tab" data-tab="office" aria-selected="false">Office</button>
     <button class="cre-tab" role="tab" data-tab="industrial" aria-selected="false">Industrial</button>
     <button class="cre-tab" role="tab" data-tab="multifamily" aria-selected="false">Multifamily</button>
@@ -53,7 +54,11 @@
 
   <!-- THIS WEEK -->
   <section class="cre-panel" id="weekly" role="tabpanel">
-    <h2 class="cre-h2 first">My weekly take</h2>
+    <h2 class="cre-h2 first">What the numbers say right now</h2>
+    <p class="cre-note flush">Written automatically from the latest data each time the site refreshes. My own read is below.</p>
+    <div class="signals" id="signals"></div>
+
+    <h2 class="cre-h2">My weekly take</h2>
     <p class="cre-note">Each week I write up what moved in the DC market and what I think it means. These are my own views, not investment advice.</p>
     <div class="cre-card" id="take-latest"><p class="cre-empty">Loading…</p></div>
     <h3 class="cre-h3 spaced">Past takes</h3>
@@ -120,6 +125,87 @@
     <p class="cre-note">Sources: FRED (Federal Reserve Bank of St. Louis), drawing on the U.S. Treasury, Freddie Mac’s Primary Mortgage Market Survey, the U.S. Department of Labor and the Federal Reserve Board. Updated every Monday.</p>
   </section>
 
+  <!-- OUTLOOK -->
+  <section class="cre-panel" id="outlook" role="tabpanel" hidden>
+    <div class="cre-take">
+      <p>Current numbers only mean something next to history and next to what usually moves first. This tab places each sector in its cycle, checks how today’s readings compare with the last five years, follows the indicators that tend to turn before vacancy does, and shows how exposed property values are to interest rates.</p>
+    </div>
+
+    <h2 class="cre-h2 first">Where each sector sits in the cycle</h2>
+    <div class="cycle">
+      <div class="cycle-clock" id="cycle-clock" role="img" aria-label="Market cycle clock placing each sector in a phase"></div>
+      <div class="cycle-list" id="cycle-list"></div>
+    </div>
+    <p class="cre-note">How the placement works: each sector is plotted from two facts, whether vacancy sits above or below a balanced level and whether it rose or fell over roughly the last year (changes under 10 bps count as flat). High and falling is <b>Recovery</b>, low and falling is <b>Expansion</b>, low and rising is <b>Oversupply</b>, and high and rising is <b>Downturn</b>. The farther vacancy is from balanced, the deeper into its phase a sector sits. The balanced levels are my own rule-of-thumb assumptions, listed beside each sector, not published figures.</p>
+
+    <h2 class="cre-h2">How unusual is today?</h2>
+    <p class="cre-note flush">Each bar runs from the lowest to the highest reading of the last five years. The dot is the latest reading.</p>
+    <div class="ranges" id="ranges"></div>
+
+    <h2 class="cre-h2">Leading indicators</h2>
+    <div class="cre-take"><p>Vacancy and rents are lagging numbers: they report decisions made a year or more ago. These four series tend to move first: banks change how easily they lend, prices reset, developers stop pulling permits, and construction costs decide whether new projects pencil.</p></div>
+    <div class="cre-grid2 two">
+      <div class="cre-card">
+        <h3 class="cre-h3">Banks tightening CRE lending standards</h3>
+        <div class="cre-legend"><span><i class="cre-sw c3"></i>Office, retail and industrial</span><span><i class="cre-sw c4"></i>Apartments</span><span><i class="cre-sw c1"></i>Construction</span></div>
+        <div class="cre-chart" data-chart="lead-sloos"></div>
+        <p class="cre-note">Net share of U.S. banks tightening, from the Fed’s Senior Loan Officer Survey. Above zero means credit is getting harder to get. Tight credit in 2023 came before the deal drought and the rise in delinquencies.</p>
+      </div>
+      <div class="cre-card">
+        <h3 class="cre-h3">Commercial property prices, year over year</h3>
+        <div class="cre-chart" data-chart="lead-prices"></div>
+        <p class="cre-note">U.S. commercial real estate price index (Bank for International Settlements, via FRED). Prices reset before vacancy peaks, because buyers price in what they expect.</p>
+      </div>
+      <div class="cre-card">
+        <h3 class="cre-h3">Apartment permits, DC metro, trailing 12 months</h3>
+        <div class="cre-chart" data-chart="lead-permits"></div>
+        <p class="cre-note">Units in buildings with two or more homes (all permits minus single-family), seasonally adjusted, U.S. Census Bureau. Permits today are deliveries in two to three years, so a falling line points to a tighter apartment market ahead.</p>
+      </div>
+      <div class="cre-card">
+        <h3 class="cre-h3">Construction material costs, year over year</h3>
+        <div class="cre-chart" data-chart="lead-costs"></div>
+        <p class="cre-note">Producer price index for goods used in nonresidential construction (BLS). When building costs rise faster than rents, fewer projects start, which limits future supply.</p>
+      </div>
+    </div>
+
+    <h2 class="cre-h2">Federal leases coming due</h2>
+    <div class="cre-take"><p>The federal government is the largest office tenant in the region, and most of its space is leased through GSA. Every lease that expires is a decision: renew, shrink, consolidate or leave. Counting expirations by year shows when that pressure lands on each market.</p></div>
+    <div class="cre-grid" id="fed-cards"></div>
+    <div class="cre-card gap-top">
+      <h3 class="cre-h3">GSA leases by expiration year</h3>
+      <div class="cre-legend"><span><i class="cre-sw c0"></i>Washington, DC</span><span><i class="cre-sw c1"></i>Northern Virginia</span><span><i class="cre-sw c2"></i>Suburban Maryland</span></div>
+      <div class="cre-chart" id="fed-bars"></div>
+      <p class="cre-note">“Past due” means the expiration date has passed but the lease is still listed, which usually means a holdover or a short-term extension while GSA decides.</p>
+    </div>
+    <h3 class="cre-h3 spaced">Largest buildings with a GSA lease expiring by <span id="fed-horizon">—</span></h3>
+    <div class="cre-tblwrap"><table class="cre-tbl" id="fed-top"></table></div>
+    <p class="cre-note">Source: GSA Inventory of Owned and Leased Properties, public domain, as of <span id="fed-asof">—</span>, refreshed weekly. Square footage is the whole building’s rentable area as GSA lists it, which can be more than the government leases there. Markets are assigned by ZIP code: all of DC; Arlington, Alexandria, Fairfax, Loudoun and Prince William for Northern Virginia; Montgomery and Prince George’s for Suburban Maryland.</p>
+
+    <h2 class="cre-h2">Rate sensitivity calculator</h2>
+    <div class="cre-take"><p>A property’s value is roughly its net operating income divided by its cap rate. Because the cap rate is in the denominator, small moves in it change values a lot, and debt magnifies the hit to the owner’s equity. Move the slider to see how much.</p></div>
+    <div class="calc cre-card" id="calc">
+      <div class="calc-in">
+        <label>Net operating income (per year)<span class="calc-field">$<input type="number" id="calc-noi" value="1000000" min="0" step="50000" inputmode="numeric"></span></label>
+        <label>Cap rate when bought<span class="calc-field"><input type="number" id="calc-cap" value="6.5" min="2" max="15" step="0.25" inputmode="decimal">%</span></label>
+        <label>Loan-to-value<span class="calc-field"><input type="number" id="calc-ltv" value="60" min="0" max="90" step="5" inputmode="numeric">%</span></label>
+        <label class="calc-slide">Cap rate change: <b id="calc-move-out">+100 bps</b>
+          <input type="range" id="calc-move" min="-150" max="300" step="25" value="100" aria-describedby="calc-move-help">
+          <span class="calc-scale" aria-hidden="true"><span>−150</span><span>0</span><span>+300 bps</span></span>
+        </label>
+        <p class="cre-note" id="calc-move-help">Cap rates don’t move one-for-one with Treasuries. If the 10-year rises 50 bps and cap rates follow halfway, try +25 bps.</p>
+      </div>
+      <div class="calc-out">
+        <div class="calc-row"><span>Value before</span><b id="calc-v0">—</b></div>
+        <div class="calc-row"><span>Value after</span><b id="calc-v1">—</b></div>
+        <div class="calc-big"><span id="calc-dv">—</span><small>change in property value</small></div>
+        <div class="calc-big"><span id="calc-de">—</span><small>change in the owner’s equity, with the loan unchanged</small></div>
+        <p class="cre-note" id="calc-spread">—</p>
+        <div class="cre-chart calc-chart" id="calc-chart"></div>
+      </div>
+    </div>
+    <p class="cre-note">An illustration, not an appraisal: it holds income constant and ignores loan paydown, rent growth and transaction costs.</p>
+  </section>
+
   <!-- OFFICE -->
   <section class="cre-panel" id="office" role="tabpanel" hidden>
     <div class="cre-take">
@@ -136,6 +222,28 @@
       <div class="cre-chart" data-chart="office"></div>
       <p class="cre-note">Total vacancy (direct + sublease), all classes, as published by CBRE each quarter. Points marked “derived” in the table below are worked out from a change CBRE reported.</p>
     </div>
+    <h2 class="cre-h2">Who is filling the desks?</h2>
+    <div class="cre-take"><p>Office demand comes from office jobs. Federal agencies are the region’s biggest tenant, but private office-using industries (consulting, law, tech, finance) employ about three times as many people. Whether private hiring can make up for federal cuts is the central question for DC office.</p></div>
+    <div class="cre-grid" id="ojobs-cards"></div>
+    <div class="cre-grid2 two gap-top">
+      <div class="cre-card">
+        <h3 class="cre-h3">Office-type jobs, indexed to December 2024 = 100</h3>
+        <div class="cre-legend"><span><i class="cre-sw c0"></i>Federal government</span><span><i class="cre-sw c3"></i>Professional &amp; business services</span><span><i class="cre-sw c4"></i>Financial activities</span><span><i class="cre-sw c1"></i>Information</span></div>
+        <div class="cre-chart" data-chart="ojobs-index"></div>
+        <p class="cre-note">DC metro, seasonally adjusted, BLS via FRED. Indexing to the same starting month shows which groups grew or shrank fastest, whatever their size.</p>
+      </div>
+      <div class="cre-card demand" id="demand">
+        <h3 class="cre-h3">Demand math: jobs to square feet</h3>
+        <p class="cre-note flush">A common rule of thumb: each office worker uses 150 to 250 square feet. Multiply the change in office-type jobs by that figure for a rough read on space demand.</p>
+        <label class="calc-slide">Square feet per worker: <b id="dem-sf-out">175 SF</b>
+          <input type="range" id="dem-sf" min="125" max="275" step="25" value="175">
+        </label>
+        <div class="dem-rows" id="dem-rows"></div>
+        <div class="calc-big"><span id="dem-total">—</span><small id="dem-total-lbl">implied change in occupied office space since Dec 2024</small></div>
+        <p class="cre-note" id="dem-note">—</p>
+      </div>
+    </div>
+
     <h2 class="cre-h2">Every quarter on file</h2>
     <div class="cre-tblwrap"><table class="cre-tbl" data-table="office"></table></div>
   </section>
@@ -188,6 +296,21 @@
       <div class="cre-card"><h3 class="cre-h3">Asking rent growth, year over year</h3><div class="cre-chart" data-chart="mf-rent"></div></div>
     </div>
     <p class="cre-note">Northmarq quarterly reports (built on Yardi and CoStar data), covering the whole metro. Other firms measure apartment vacancy differently, so the series is kept to one source.</p>
+
+    <h2 class="cre-h2">Rent by neighborhood</h2>
+    <div class="cre-take"><p>The metro average hides a wide spread. Ranking neighborhoods side by side shows where new supply is holding rents back and where tight supply is still pushing them up. Switch the sort to see who is gaining fastest.</p></div>
+    <div class="cre-card">
+      <div class="rent-bar">
+        <div class="cre-legend"><span><i class="cre-sw c0"></i>Washington, DC</span><span><i class="cre-sw c1"></i>Northern Virginia</span><span><i class="cre-sw c2"></i>Suburban Maryland</span></div>
+        <div class="seg" role="group" aria-label="Sort neighborhoods by">
+          <button type="button" data-sort="rent" aria-pressed="true">Rent</button>
+          <button type="button" data-sort="yoy" aria-pressed="false">1-year change</button>
+          <button type="button" data-sort="chg_3y" aria-pressed="false">3-year change</button>
+        </div>
+      </div>
+      <div class="rents" id="rents"><p class="cre-empty">Neighborhood rents load after the next data refresh.</p></div>
+      <p class="cre-note" id="rents-note">Typical monthly asking rent for all rental homes in each ZIP code (apartments, condos and houses), from the Zillow Observed Rent Index. Labels name the main rental area in each ZIP; ZIP borders don’t match neighborhoods exactly. Updated monthly.</p>
+    </div>
   </section>
 
   <!-- DATA CENTERS -->
@@ -250,9 +373,10 @@
       <li><b>Vacancy</b>: share of space that is empty, including sublease space. <b>Net absorption</b>: space newly occupied minus space vacated during the quarter; positive means demand is growing. <b>Asking rent</b>: what landlords advertise per square foot per year (FS = full service, the tenant's rent includes operating costs; NNN = triple net, the tenant pays taxes, insurance and upkeep on top).</li>
       <li><b>One source per sector</b>: office and industrial use CBRE, multifamily uses Northmarq, data centers use CBRE, and the economy uses FRED. Brokers define markets and vacancy differently, so figures from different firms aren't comparable.</li>
       <li><b>Derived points</b>: where a report gives only a change (for example “down 40 bps”), the level is worked out from the prior published figure and labeled “derived”. CBRE sometimes restates earlier quarters, so its newest report wins.</li>
-      <li><b>Updates</b>: economic data refreshes automatically every Monday from FRED. Broker figures are added within a few weeks of each quarter's reports.</li>
+      <li><b>Cycle clock and ranges</b>: the cycle placement is a simple rule (vacancy above or below a balanced level, and its direction over about a year); the balanced levels are my assumptions. The five-year ranges use every monthly or quarterly reading in the last five years.</li>
+      <li><b>Updates</b>: economic data refreshes automatically every Monday from FRED, federal leases from GSA, and neighborhood rents from Zillow. Broker figures are added within a few weeks of each quarter's reports.</li>
       <li><b>Weekly takes</b>: personal opinions for learning and discussion, not investment advice.</li>
-      <li>Sources: CBRE Research (Washington DC, Northern Virginia and Suburban Maryland Office and Industrial Figures; North America Data Center Trends), Northmarq Washington, D.C. Multifamily Market Insights, and FRED (Federal Reserve Bank of St. Louis) series GS10, WGS10YR, MORTGAGE30US (Freddie Mac), ICSA, DCICLAIMS, VAICLAIMS, MDICLAIMS, CREACBW027SBOG, DRCRELEXFACBS, FEDFUNDS, CPIAUCSL, PAYEMS, UNRATE, WASH911URN, WASH911NA and SMU11479009091000001SA.</li>
+      <li>Sources: CBRE Research (Washington DC, Northern Virginia and Suburban Maryland Office and Industrial Figures; North America Data Center Trends), Zillow Research (Observed Rent Index by ZIP code), Northmarq Washington, D.C. Multifamily Market Insights, and FRED (Federal Reserve Bank of St. Louis) series GS10, WGS10YR, MORTGAGE30US (Freddie Mac), ICSA, DCICLAIMS, VAICLAIMS, MDICLAIMS, CREACBW027SBOG, DRCRELEXFACBS, FEDFUNDS, CPIAUCSL, PAYEMS, UNRATE, WASH911URN, WASH911NA, SMU11479009091000001SA, WASH911PBSV, WASH911FIRE, WASH911INFO, SUBLPDRCSN, SUBLPDRCSM, SUBLPDRCSC, COMREPUSQ159N, WASH911BPPRIVSA, WASH911BP1FHSA and WPUIP2312301; GSA Inventory of Owned and Leased Properties (lease expirations).</li>
     </ul>
   </details>
   <footer class="cre-foot">

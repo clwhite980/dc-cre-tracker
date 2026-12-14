@@ -1,240 +1,499 @@
 [
-{
-"month": "2024-01",
-"fed_funds": 5.33,
-"cpi": 309.698,
-"payrolls_k": 157032,
-"us_unemployment": 3.7
-},
-{
-"month": "2024-02",
-"fed_funds": 5.33,
-"cpi": 310.967,
-"payrolls_k": 157238,
-"us_unemployment": 3.9
-},
-{
-"month": "2024-03",
-"fed_funds": 5.33,
-"cpi": 312.345,
-"payrolls_k": 157466,
-"us_unemployment": 3.9
-},
-{
-"month": "2024-04",
-"fed_funds": 5.33,
-"cpi": 313.023,
-"payrolls_k": 157530,
-"us_unemployment": 3.9
-},
-{
-"month": "2024-05",
-"fed_funds": 5.33,
-"cpi": 313.175,
-"payrolls_k": 157608,
-"us_unemployment": 3.9
-},
-{
-"month": "2024-06",
-"fed_funds": 5.33,
-"cpi": 313.044,
-"payrolls_k": 157695,
-"us_unemployment": 4.1
-},
-{
-"month": "2024-07",
-"fed_funds": 5.33,
-"cpi": 313.569,
-"payrolls_k": 157748,
-"us_unemployment": 4.2
-},
-{
-"month": "2024-08",
-"fed_funds": 5.33,
-"cpi": 314.062,
-"payrolls_k": 157757,
-"us_unemployment": 4.2
-},
-{
-"month": "2024-09",
-"fed_funds": 5.13,
-"cpi": 314.732,
-"payrolls_k": 157912,
-"us_unemployment": 4.1
-},
-{
-"month": "2024-10",
-"fed_funds": 4.83,
-"cpi": 315.631,
-"payrolls_k": 157945,
-"us_unemployment": 4.1
-},
-{
-"month": "2024-11",
-"fed_funds": 4.64,
-"cpi": 316.528,
-"payrolls_k": 158079,
-"us_unemployment": 4.2
-},
-{
-"month": "2024-12",
-"fed_funds": 4.48,
-"cpi": 317.604,
-"payrolls_k": 158316,
-"us_unemployment": 4.1
-},
-{
-"month": "2025-01",
-"fed_funds": 4.33,
-"cpi": 318.961,
-"payrolls_k": 158268,
-"us_unemployment": 4.0
-},
-{
-"month": "2025-02",
-"fed_funds": 4.33,
-"cpi": 319.679,
-"payrolls_k": 158310,
-"us_unemployment": 4.2
-},
-{
-"month": "2025-03",
-"fed_funds": 4.33,
-"cpi": 319.785,
-"payrolls_k": 158377,
-"us_unemployment": 4.2
-},
-{
-"month": "2025-04",
-"fed_funds": 4.33,
-"cpi": 320.302,
-"payrolls_k": 158485,
-"us_unemployment": 4.2
-},
-{
-"month": "2025-05",
-"fed_funds": 4.33,
-"cpi": 320.62,
-"payrolls_k": 158498,
-"us_unemployment": 4.3
-},
-{
-"month": "2025-06",
-"fed_funds": 4.33,
-"cpi": 321.435,
-"payrolls_k": 158478,
-"us_unemployment": 4.1
-},
-{
-"month": "2025-07",
-"fed_funds": 4.33,
-"cpi": 322.169,
-"payrolls_k": 158542,
-"us_unemployment": 4.3
-},
-{
-"month": "2025-08",
-"fed_funds": 4.33,
-"cpi": 323.291,
-"payrolls_k": 158472,
-"us_unemployment": 4.3
-},
-{
-"month": "2025-09",
-"fed_funds": 4.22,
-"cpi": 324.245,
-"payrolls_k": 158548,
-"us_unemployment": 4.4
-},
-{
-"month": "2025-10",
-"fed_funds": 4.09,
-"cpi": null,
-"payrolls_k": 158408,
-"us_unemployment": null
-},
-{
-"month": "2025-11",
-"fed_funds": 3.88,
-"cpi": 325.063,
-"payrolls_k": 158449,
-"us_unemployment": 4.5
-},
-{
-"month": "2025-12",
-"fed_funds": 3.72,
-"cpi": 326.031,
-"payrolls_k": 158432,
-"us_unemployment": 4.4
-},
-{
-"month": "2026-01",
-"fed_funds": 3.64,
-"cpi": 326.588,
-"payrolls_k": 158592,
-"us_unemployment": 4.3
-},
-{
-"month": "2026-02",
-"fed_funds": 3.64,
-"cpi": 327.46,
-"payrolls_k": 158436,
-"us_unemployment": 4.4
-},
-{
-"month": "2026-03",
-"fed_funds": 3.64,
-"cpi": 330.293,
-"payrolls_k": 158650,
-"us_unemployment": 4.3
-},
-{
-"month": "2026-04",
-"fed_funds": 3.64,
-"cpi": 332.407,
-"payrolls_k": 158798,
-"us_unemployment": 4.3
-},
-{
-"month": "2026-05",
-"fed_funds": 3.63,
-"cpi": 333.979,
-"payrolls_k": 158861,
-"us_unemployment": 4.3
-},
-{
-"month": "2026-06",
-"fed_funds": 3.63,
-"cpi": 332.568,
-"payrolls_k": 158892,
-"us_unemployment": 4.2
-},
-{
-"month": "2026-07",
-"fed_funds": 3.63,
-"cpi": 332.813,
-"payrolls_k": 158882,
-"us_unemployment": 4.1
-},
-{
-"month": "2026-08",
-"fed_funds": 3.63,
-"cpi": 334.131,
-"payrolls_k": 159068,
-"us_unemployment": 4.1
-},
-{
-"month": "2026-09",
-"fed_funds": 3.75,
-"cpi": 336.298,
-"payrolls_k": 159128,
-"us_unemployment": 4.2
-},
-{
-"month": "2026-10",
-"fed_funds": 3.88,
-"cpi": 337.476,
-"payrolls_k": 159293,
-"us_unemployment": 4.1
-}
+ {
+  "month": "2021-01",
+  "fed_funds": 0.09,
+  "cpi": 262.687,
+  "payrolls_k": 142863,
+  "us_unemployment": 6.4
+ },
+ {
+  "month": "2021-02",
+  "fed_funds": 0.08,
+  "cpi": 263.579,
+  "payrolls_k": 143380,
+  "us_unemployment": 6.2
+ },
+ {
+  "month": "2021-03",
+  "fed_funds": 0.07,
+  "cpi": 264.961,
+  "payrolls_k": 144232,
+  "us_unemployment": 6.1
+ },
+ {
+  "month": "2021-04",
+  "fed_funds": 0.07,
+  "cpi": 266.614,
+  "payrolls_k": 144587,
+  "us_unemployment": 6.1
+ },
+ {
+  "month": "2021-05",
+  "fed_funds": 0.06,
+  "cpi": 268.383,
+  "payrolls_k": 145065,
+  "us_unemployment": 5.8
+ },
+ {
+  "month": "2021-06",
+  "fed_funds": 0.08,
+  "cpi": 270.654,
+  "payrolls_k": 145820,
+  "us_unemployment": 5.9
+ },
+ {
+  "month": "2021-07",
+  "fed_funds": 0.1,
+  "cpi": 271.903,
+  "payrolls_k": 146762,
+  "us_unemployment": 5.4
+ },
+ {
+  "month": "2021-08",
+  "fed_funds": 0.09,
+  "cpi": 272.676,
+  "payrolls_k": 147314,
+  "us_unemployment": 5.1
+ },
+ {
+  "month": "2021-09",
+  "fed_funds": 0.08,
+  "cpi": 273.91,
+  "payrolls_k": 147771,
+  "us_unemployment": 4.7
+ },
+ {
+  "month": "2021-10",
+  "fed_funds": 0.08,
+  "cpi": 276.55,
+  "payrolls_k": 148572,
+  "us_unemployment": 4.5
+ },
+ {
+  "month": "2021-11",
+  "fed_funds": 0.08,
+  "cpi": 278.919,
+  "payrolls_k": 149230,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2021-12",
+  "fed_funds": 0.08,
+  "cpi": 280.845,
+  "payrolls_k": 149816,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2022-01",
+  "fed_funds": 0.08,
+  "cpi": 282.543,
+  "payrolls_k": 150006,
+  "us_unemployment": 4.0
+ },
+ {
+  "month": "2022-02",
+  "fed_funds": 0.08,
+  "cpi": 284.5,
+  "payrolls_k": 150825,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2022-03",
+  "fed_funds": 0.2,
+  "cpi": 287.674,
+  "payrolls_k": 151315,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2022-04",
+  "fed_funds": 0.33,
+  "cpi": 288.561,
+  "payrolls_k": 151623,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2022-05",
+  "fed_funds": 0.77,
+  "cpi": 291.298,
+  "payrolls_k": 151924,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2022-06",
+  "fed_funds": 1.21,
+  "cpi": 294.957,
+  "payrolls_k": 152358,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2022-07",
+  "fed_funds": 1.68,
+  "cpi": 294.913,
+  "payrolls_k": 153072,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2022-08",
+  "fed_funds": 2.33,
+  "cpi": 295.097,
+  "payrolls_k": 153362,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2022-09",
+  "fed_funds": 2.56,
+  "cpi": 296.349,
+  "payrolls_k": 153582,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2022-10",
+  "fed_funds": 3.08,
+  "cpi": 298.007,
+  "payrolls_k": 153939,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2022-11",
+  "fed_funds": 3.78,
+  "cpi": 298.786,
+  "payrolls_k": 154242,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2022-12",
+  "fed_funds": 4.1,
+  "cpi": 298.832,
+  "payrolls_k": 154342,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2023-01",
+  "fed_funds": 4.33,
+  "cpi": 300.42,
+  "payrolls_k": 154776,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2023-02",
+  "fed_funds": 4.57,
+  "cpi": 301.45,
+  "payrolls_k": 155066,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2023-03",
+  "fed_funds": 4.65,
+  "cpi": 301.821,
+  "payrolls_k": 155134,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2023-04",
+  "fed_funds": 4.83,
+  "cpi": 302.845,
+  "payrolls_k": 155375,
+  "us_unemployment": 3.4
+ },
+ {
+  "month": "2023-05",
+  "fed_funds": 5.06,
+  "cpi": 303.334,
+  "payrolls_k": 155655,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2023-06",
+  "fed_funds": 5.08,
+  "cpi": 304.014,
+  "payrolls_k": 155880,
+  "us_unemployment": 3.6
+ },
+ {
+  "month": "2023-07",
+  "fed_funds": 5.12,
+  "cpi": 304.609,
+  "payrolls_k": 156043,
+  "us_unemployment": 3.5
+ },
+ {
+  "month": "2023-08",
+  "fed_funds": 5.33,
+  "cpi": 306.082,
+  "payrolls_k": 156261,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2023-09",
+  "fed_funds": 5.33,
+  "cpi": 307.276,
+  "payrolls_k": 156417,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2023-10",
+  "fed_funds": 5.33,
+  "cpi": 307.696,
+  "payrolls_k": 156576,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2023-11",
+  "fed_funds": 5.33,
+  "cpi": 308.148,
+  "payrolls_k": 156703,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2023-12",
+  "fed_funds": 5.33,
+  "cpi": 308.741,
+  "payrolls_k": 156857,
+  "us_unemployment": 3.8
+ },
+ {
+  "month": "2024-01",
+  "fed_funds": 5.33,
+  "cpi": 309.698,
+  "payrolls_k": 157032,
+  "us_unemployment": 3.7
+ },
+ {
+  "month": "2024-02",
+  "fed_funds": 5.33,
+  "cpi": 310.967,
+  "payrolls_k": 157238,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2024-03",
+  "fed_funds": 5.33,
+  "cpi": 312.345,
+  "payrolls_k": 157466,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2024-04",
+  "fed_funds": 5.33,
+  "cpi": 313.023,
+  "payrolls_k": 157530,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2024-05",
+  "fed_funds": 5.33,
+  "cpi": 313.175,
+  "payrolls_k": 157608,
+  "us_unemployment": 3.9
+ },
+ {
+  "month": "2024-06",
+  "fed_funds": 5.33,
+  "cpi": 313.044,
+  "payrolls_k": 157695,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2024-07",
+  "fed_funds": 5.33,
+  "cpi": 313.569,
+  "payrolls_k": 157748,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2024-08",
+  "fed_funds": 5.33,
+  "cpi": 314.062,
+  "payrolls_k": 157757,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2024-09",
+  "fed_funds": 5.13,
+  "cpi": 314.732,
+  "payrolls_k": 157912,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2024-10",
+  "fed_funds": 4.83,
+  "cpi": 315.631,
+  "payrolls_k": 157945,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2024-11",
+  "fed_funds": 4.64,
+  "cpi": 316.528,
+  "payrolls_k": 158079,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2024-12",
+  "fed_funds": 4.48,
+  "cpi": 317.604,
+  "payrolls_k": 158316,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2025-01",
+  "fed_funds": 4.33,
+  "cpi": 318.961,
+  "payrolls_k": 158268,
+  "us_unemployment": 4.0
+ },
+ {
+  "month": "2025-02",
+  "fed_funds": 4.33,
+  "cpi": 319.679,
+  "payrolls_k": 158310,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2025-03",
+  "fed_funds": 4.33,
+  "cpi": 319.785,
+  "payrolls_k": 158377,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2025-04",
+  "fed_funds": 4.33,
+  "cpi": 320.302,
+  "payrolls_k": 158485,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2025-05",
+  "fed_funds": 4.33,
+  "cpi": 320.62,
+  "payrolls_k": 158498,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2025-06",
+  "fed_funds": 4.33,
+  "cpi": 321.435,
+  "payrolls_k": 158478,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2025-07",
+  "fed_funds": 4.33,
+  "cpi": 322.169,
+  "payrolls_k": 158542,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2025-08",
+  "fed_funds": 4.33,
+  "cpi": 323.291,
+  "payrolls_k": 158472,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2025-09",
+  "fed_funds": 4.22,
+  "cpi": 324.245,
+  "payrolls_k": 158548,
+  "us_unemployment": 4.4
+ },
+ {
+  "month": "2025-10",
+  "fed_funds": 4.09,
+  "cpi": null,
+  "payrolls_k": 158408,
+  "us_unemployment": null
+ },
+ {
+  "month": "2025-11",
+  "fed_funds": 3.88,
+  "cpi": 325.063,
+  "payrolls_k": 158449,
+  "us_unemployment": 4.5
+ },
+ {
+  "month": "2025-12",
+  "fed_funds": 3.72,
+  "cpi": 326.031,
+  "payrolls_k": 158432,
+  "us_unemployment": 4.4
+ },
+ {
+  "month": "2026-01",
+  "fed_funds": 3.64,
+  "cpi": 326.588,
+  "payrolls_k": 158592,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2026-02",
+  "fed_funds": 3.64,
+  "cpi": 327.46,
+  "payrolls_k": 158436,
+  "us_unemployment": 4.4
+ },
+ {
+  "month": "2026-03",
+  "fed_funds": 3.64,
+  "cpi": 330.293,
+  "payrolls_k": 158650,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2026-04",
+  "fed_funds": 3.64,
+  "cpi": 332.407,
+  "payrolls_k": 158798,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2026-05",
+  "fed_funds": 3.63,
+  "cpi": 333.979,
+  "payrolls_k": 158861,
+  "us_unemployment": 4.3
+ },
+ {
+  "month": "2026-06",
+  "fed_funds": 3.63,
+  "cpi": 332.568,
+  "payrolls_k": 158892,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2026-07",
+  "fed_funds": 3.63,
+  "cpi": 332.813,
+  "payrolls_k": 158882,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2026-08",
+  "fed_funds": 3.63,
+  "cpi": 334.131,
+  "payrolls_k": 159068,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2026-09",
+  "fed_funds": 3.75,
+  "cpi": 336.298,
+  "payrolls_k": 159071,
+  "us_unemployment": 4.2
+ },
+ {
+  "month": "2026-10",
+  "fed_funds": 3.88,
+  "cpi": 337.476,
+  "payrolls_k": 159215,
+  "us_unemployment": 4.1
+ },
+ {
+  "month": "2026-11",
+  "fed_funds": 3.88,
+  "cpi": null,
+  "payrolls_k": 159209,
+  "us_unemployment": 4.0
+ }
 ]

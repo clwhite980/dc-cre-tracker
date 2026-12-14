@@ -20,11 +20,17 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - name: Refresh FRED data
+      - name: Refresh FRED, GSA and Zillow data
         id: refresh
         continue-on-error: true
-        timeout-minutes: 8
-        run: python scripts/update_fred.py
+        timeout-minutes: 10
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}   # optional; blank falls back to FRED's CSV download
+        run: |
+          python scripts/update_fred.py && fred=0 || fred=1
+          python scripts/update_gsa.py && gsa=0 || gsa=1
+          python scripts/update_zillow.py && zil=0 || zil=1
+          [ $fred -eq 0 ] || [ $gsa -eq 0 ] || [ $zil -eq 0 ]
 
       - name: Save refreshed data to the repository
         if: steps.refresh.outcome == 'success'
