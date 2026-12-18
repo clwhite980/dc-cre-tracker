@@ -451,6 +451,25 @@
     return S;
   }
 
+  function drawBoard(D) {
+    const el = document.getElementById('hero-board');
+    if (!el) return;
+    const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+    const groups = [];
+    cycleSectors(D).forEach((s) => {
+      const [sector, place] = s.label.split(', ');
+      let g = groups.find((x) => x.sector === sector);
+      if (!g) { g = { sector, color: s.color, rows: [] }; groups.push(g); }
+      g.rows.push({ ...s, place });
+    });
+    el.innerHTML = groups.map((g) => `<div class="bd" style="--c:${g.color}"><div class="bd-k">${esc(g.sector)}</div>` +
+      g.rows.map((s) => {
+        const ch = s.d == null ? esc(s.when) : `<span class="${s.d < 0 ? 'ok' : s.d > 0 ? 'bad' : ''}">${fmt.bps(s.d)}</span> since ${esc(s.since)}`;
+        return `<div class="bd-row"><div class="bd-place">${esc(s.place || '')}${s.phase ? ` <i>${esc(s.phase)}</i>` : ''}</div>` +
+          `<div class="bd-v">${fmt.pct(s.v)}</div><div class="bd-s">${ch}</div></div>`;
+      }).join('') + `</div>`).join('');
+  }
+
   function drawCycle(D) {
     const box = document.getElementById('cycle-clock'), list = document.getElementById('cycle-list');
     if (!box || box.closest('[hidden]')) return;
@@ -979,7 +998,7 @@
     calcRun = setupCalc(D);
     buildSignals(D); drawOfficeJobs(D); drawRents(D); setupRentSort(D);
     setupTabs(D);
-    drawCharts(D); drawOutlook(D);
+    drawCharts(D); drawOutlook(D); drawBoard(D);
     fetch('data/meta.json', { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).then((m) => {
       const el = document.getElementById('refreshed');
       if (el && m && m.refreshed) el.textContent = fmt.date(m.refreshed.slice(0, 10));

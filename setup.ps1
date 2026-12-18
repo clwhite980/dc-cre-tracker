@@ -105,6 +105,23 @@ try {
     # bring in the weekly data refreshes GitHub saved since the last upload
     git pull --rebase origin main; Check 'Downloading the latest data from GitHub'
   }
+
+  # Refresh the economic data from this PC (FRED blocks GitHub's servers but not home internet)
+  Say "Refreshing FRED, GSA and Zillow data from this computer"
+  $py = $null
+  foreach ($c in @("$HOME\anaconda3\python.exe",'py','python')) {
+    if (Get-Command $c -ErrorAction SilentlyContinue) { $py = $c; break }
+  }
+  if ($py) {
+    & $py scripts\update_fred.py
+    & $py scripts\update_gsa.py
+    & $py scripts\update_zillow.py
+    git add site/data
+    git diff --cached --quiet
+    if ($LASTEXITCODE -ne 0) { git commit -m "Data refresh from local PC" | Out-Null; Check 'Saving the refreshed data' }
+  } else {
+    Write-Host "Python wasn't found, so the data wasn't refreshed. The site will still publish." -ForegroundColor Yellow
+  }
   git push -u origin main; Check 'git push'
   Start-Sleep -Seconds 8
   $runId = (gh run list --repo "$GhUser/$RepoName" --workflow deploy.yml --limit 1 --json databaseId --jq '.[0].databaseId')
